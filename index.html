@@ -1,0 +1,5157 @@
+<header class="portfolio-header">
+  <div class="header-container">
+
+    <a href="#home" class="header-logo">
+      Fakhar un Nisa<span>.</span>
+    </a>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+
+    <label for="nav-toggle" class="menu-icon">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <nav class="header-nav">
+      <a href="#home">Home</a>
+      <a href="#skills">Skills</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#education">Education</a>
+      <a href="#selected-works">Portfolio</a>
+      <a href="#client-reviews">Reviews</a>
+
+      <a href="tel:+923290305024" class="header-contact">
+        +92 329 0305024 <span>↗</span>
+      </a>
+    </nav>
+
+  </div>
+</header>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+.portfolio-header {
+  width: 100%;
+  background: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+  box-shadow: 0 3px 20px rgba(75, 35, 110, 0.07);
+}
+
+.header-container {
+  width: 100%;
+  max-width: 1500px;
+  min-height: 85px;
+  margin: auto;
+  padding: 0 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.header-logo {
+  font-size: 29px;
+  font-weight: 800;
+  color: #432064;
+  text-decoration: none;
+  letter-spacing: -1px;
+  white-space: nowrap;
+}
+
+.header-logo span {
+  color: #9462c5;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 23px;
+}
+
+.header-nav a {
+  text-decoration: none;
+  color: #51445e;
+  font-size: 12px;
+  font-weight: 500;
+  transition: 0.3s ease;
+  white-space: nowrap;
+}
+
+.header-nav a:hover {
+  color: #8050b5;
+}
+
+.header-nav .header-contact {
+  background: #8050b5;
+  color: #ffffff;
+  padding: 12px 19px;
+  border-radius: 7px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.header-nav .header-contact:hover {
+  background: #643b96;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.header-contact span {
+  margin-left: 5px;
+  font-size: 15px;
+}
+
+.nav-toggle,
+.menu-icon {
+  display: none;
+}
+
+/* Tablet */
+@media (max-width: 1100px) {
+  .header-container {
+    padding: 0 3%;
+  }
+
+  .header-nav {
+    gap: 13px;
+  }
+
+  .header-nav a {
+    font-size: 11px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+  .header-container {
+    min-height: 72px;
+    padding: 0 22px;
+    position: relative;
+  }
+
+  .header-logo {
+    font-size: 26px;
+  }
+
+  .menu-icon {
+    display: flex;
+    width: 30px;
+    height: 25px;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+  }
+
+  .menu-icon span {
+    width: 100%;
+    height: 3px;
+    background: #8050b5;
+    border-radius: 5px;
+    transition: 0.3s ease;
+  }
+
+  .header-nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    padding: 20px 25px 25px;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    box-sizing: border-box;
+    box-shadow: 0 12px 20px rgba(75, 35, 110, 0.08);
+  }
+
+  .header-nav a {
+    padding: 12px 5px;
+    font-size: 13px;
+    border-bottom: 1px solid #f0e9f7;
+  }
+
+  .header-nav .header-contact {
+    margin-top: 12px;
+    text-align: center;
+    border: none;
+    padding: 13px;
+  }
+
+  .nav-toggle:checked ~ .header-nav {
+    display: flex;
+  }
+
+  .nav-toggle:checked ~ .menu-icon span:nth-child(1) {
+    transform: translateY(11px) rotate(45deg);
+  }
+
+  .nav-toggle:checked ~ .menu-icon span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .nav-toggle:checked ~ .menu-icon span:nth-child(3) {
+    transform: translateY(-11px) rotate(-45deg);
+  }
+}
+</style>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fakhar Un Nisa | Website Developer & Digital Marketer</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+/* =========================================
+   FAKHAR UN NISA - PREMIUM HERO SECTION
+========================================= */
+
+- {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #7856E8;
+    --primary-dark: #6240CE;
+    --coral: #F07867;
+    --orange: #F4A261;
+    --mint: #73CDBB;
+    --dark: #302D3A;
+    --text: #686575;
+    --light: #FAF9FF;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #FAF9FF;
+    color: var(--dark);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* MAIN HERO */
+
+.fn-hero {
+    position: relative;
+    width: 100%;
+    padding: 30px 7% 20px;
+    overflow: hidden;
+    isolation: isolate;
+
+    background:
+        radial-gradient(
+            circle at 82% 20%,
+            rgba(240, 120, 103, 0.13),
+            transparent 27%
+        ),
+        radial-gradient(
+            circle at 8% 90%,
+            rgba(115, 205, 187, 0.15),
+            transparent 30%
+        ),
+        linear-gradient(120deg, #FCFBFF, #F6F2FF 55%, #FFF8F4);
+}
+
+/* BACKGROUND DECORATIONS */
+
+.fn-bg-circle {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.fn-circle-one {
+    width: 370px;
+    height: 370px;
+    border: 1px solid rgba(120, 86, 232, 0.12);
+    top: -170px;
+    left: -120px;
+}
+
+.fn-circle-two {
+    width: 240px;
+    height: 240px;
+    border: 1px solid rgba(240, 120, 103, 0.18);
+    bottom: -120px;
+    right: 5%;
+}
+
+.fn-glow {
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    filter: blur(90px);
+    opacity: 0.3;
+    z-index: -1;
+}
+
+.fn-glow-one {
+    background: #BDA9FF;
+    top: 20%;
+    right: 25%;
+}
+
+.fn-glow-two {
+    background: #FFBDA9;
+    bottom: 5%;
+    left: 30%;
+}
+
+/* MAIN CONTAINER */
+
+.fn-container {
+    max-width: 1280px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    grid-template-areas:
+        "top visual"
+        "bottom visual";
+    align-items: center;
+    column-gap: 65px;
+}
+
+/* LEFT CONTENT WRAPPERS */
+
+.fn-content-top {
+    grid-area: top;
+    align-self: end;
+    position: relative;
+    z-index: 2;
+    animation: fnFadeUp 1s ease both;
+}
+
+.fn-content-bottom {
+    grid-area: bottom;
+    align-self: start;
+    position: relative;
+    z-index: 2;
+    animation: fnFadeUp 1s ease both;
+}
+
+/* INTRO BADGE */
+
+.fn-intro-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 17px;
+    border: 1px solid rgba(120, 86, 232, 0.18);
+    border-radius: 50px;
+    background: rgba(255,255,255,0.75);
+    color: var(--primary-dark);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 27px;
+    box-shadow: 0 5px 20px rgba(90,70,140,0.05);
+}
+
+.fn-status-dot {
+    width: 9px;
+    height: 9px;
+    background: #61C9A9;
+    border-radius: 50%;
+    box-shadow: 0 0 0 4px rgba(97,201,169,0.15);
+}
+
+/* HEADING */
+
+.fn-content-top h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(43px, 5.1vw, 72px);
+    line-height: 1.12;
+    letter-spacing: -3.5px;
+    font-weight: 800;
+    color: #302D3A;
+    margin-bottom: 18px;
+}
+
+.fn-content-top h1 .fn-name {
+    display: block;
+    color: var(--primary);
+    position: relative;
+}
+
+/* PROFESSIONAL TITLE */
+
+.fn-designation {
+    font-size: clamp(17px, 2vw, 21px);
+    font-weight: 700;
+    line-height: 1.5;
+    margin-bottom: 18px;
+    color: var(--orange);
+}
+
+/* DESCRIPTION */
+
+.fn-description {
+    max-width: 540px;
+    color: var(--text);
+    font-size: 15.5px;
+    line-height: 1.95;
+    margin-bottom: 32px;
+}
+
+/* BUTTONS */
+
+.fn-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.fn-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+    padding: 15px 23px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.fn-btn-primary {
+    color: white;
+    background: linear-gradient(110deg, #7856E8, #9B70E9);
+    box-shadow: 0 10px 25px rgba(120,86,232,0.23);
+}
+
+.fn-btn-primary:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(120,86,232,0.3);
+}
+
+.fn-btn svg {
+    width: 17px;
+    height: 17px;
+}
+
+/* RIGHT IMAGE AREA */
+
+.fn-visual {
+    grid-area: visual;
+    position: relative;
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: fnFadeIn 1.2s ease both;
+}
+
+/* PORTRAIT FRAME */
+
+.fn-portrait-frame {
+    position: relative;
+    width: min(100%, 420px);
+    height: 485px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    border-radius: 48% 48% 25px 25px;
+    background:
+        linear-gradient(
+            145deg,
+            #E4D9FF 0%,
+            #F6DCD5 52%,
+            #C8EEE5 100%
+        );
+    overflow: hidden;
+    box-shadow: 0 30px 75px rgba(100,75,145,0.13);
+}
+
+/* DECORATIVE SHAPE */
+
+.fn-portrait-frame::before {
+    content: "";
+    position: absolute;
+    width: 340px;
+    height: 340px;
+    border: 1px solid rgba(255,255,255,0.75);
+    border-radius: 50%;
+    top: 55px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.fn-portrait-frame::after {
+    content: "";
+    position: absolute;
+    width: 265px;
+    height: 265px;
+    background: rgba(255,255,255,0.18);
+    border-radius: 50%;
+    top: 95px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* USER IMAGE */
+
+.fn-portrait-frame img {
+    position: relative;
+    z-index: 2;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center bottom;
+    transition: transform 0.6s ease;
+}
+
+.fn-portrait-frame:hover img {
+    transform: scale(1.035);
+}
+
+/* DECORATIVE STAR */
+
+.fn-star {
+    position: absolute;
+    color: var(--coral);
+    font-size: 36px;
+    animation: fnSpin 12s linear infinite;
+}
+
+.fn-star-one {
+    top: 30px;
+    left: 25px;
+}
+
+.fn-star-two {
+    bottom: 50px;
+    left: 20px;
+    font-size: 23px;
+    color: var(--mint);
+}
+
+/* ANIMATIONS */
+
+@keyframes fnFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fnFadeIn {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fnSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 1050px) {
+
+    .fn-hero {
+        padding: 25px 5% 15px;
+    }
+
+    .fn-container {
+        column-gap: 30px;
+        grid-template-columns: 1fr 0.9fr;
+    }
+
+    .fn-content-top h1 {
+        font-size: 53px;
+    }
+
+    .fn-portrait-frame {
+        height: 420px;
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 760px) {
+
+    .fn-hero {
+        padding: 22px 6% 14px;
+        min-height: auto;
+    }
+
+    .fn-container {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "top"
+            "visual"
+            "bottom";
+        gap: 30px;
+    }
+
+    .fn-content-top,
+    .fn-content-bottom {
+        text-align: center;
+    }
+
+    .fn-intro-badge {
+        margin-bottom: 22px;
+    }
+
+    .fn-content-top h1 {
+        font-size: clamp(42px, 10vw, 58px);
+        letter-spacing: -2.5px;
+    }
+
+    .fn-designation {
+        font-size: 17px;
+        margin-bottom: 0;
+    }
+
+    .fn-description {
+        font-size: 14px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-bottom: 26px;
+    }
+
+    .fn-buttons {
+        justify-content: center;
+    }
+
+    .fn-visual {
+        min-height: 430px;
+        margin: 0 auto;
+        width: 100%;
+        max-width: 450px;
+    }
+
+    .fn-portrait-frame {
+        width: 80%;
+        max-width: 350px;
+        height: 400px;
+    }
+
+}
+
+@media (max-width: 420px) {
+
+    .fn-hero {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .fn-content-top h1 {
+        font-size: 40px;
+    }
+
+    .fn-portrait-frame {
+        height: 350px;
+    }
+
+    .fn-visual {
+        min-height: 385px;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .fn-hero *,
+    .fn-hero *::before,
+    .fn-hero *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================================
+     HERO SECTION START
+========================================= -->
+
+<section class="fn-hero" id="home">
+
+    <!-- Background Elements -->
+
+    <div class="fn-bg-circle fn-circle-one"></div>
+    <div class="fn-bg-circle fn-circle-two"></div>
+    <div class="fn-glow fn-glow-one"></div>
+    <div class="fn-glow fn-glow-two"></div>
+
+    <div class="fn-container">
+
+        <!-- LEFT CONTENT TOP (Badge, Heading, Subheading) -->
+
+        <div class="fn-content-top">
+
+            <div class="fn-intro-badge">
+                <span class="fn-status-dot"></span>
+                WELCOME TO MY PORTFOLIO
+            </div>
+
+            <h1>
+                Hi, I'm
+                <span class="fn-name">
+                    Fakhar Un Nisa.
+                </span>
+            </h1>
+
+            <div class="fn-designation">
+                Website Developer & Digital Marketer
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT IMAGE AREA -->
+
+        <div class="fn-visual">
+
+            <span class="fn-star fn-star-one">✳</span>
+            <span class="fn-star fn-star-two">✦</span>
+
+            <!-- PORTRAIT -->
+
+            <div class="fn-portrait-frame">
+
+                <img
+                    src="images/fakharunnisa.png"
+                    alt="Fakhar Un Nisa - Website Developer and Digital Marketing Specialist"
+                >
+
+            </div>
+
+        </div>
+
+
+        <!-- LEFT CONTENT BOTTOM (Description & Button) -->
+
+        <div class="fn-content-bottom">
+
+            <p class="fn-description">
+                I create modern, user-friendly websites and digital
+                experiences that help businesses grow online.
+                From website development to digital marketing,
+                I turn creative ideas into meaningful digital solutions.
+            </p>
+
+            <!-- CTA BUTTON -->
+
+            <div class="fn-buttons">
+
+                <a href="#selected-works" class="fn-btn fn-btn-primary">
+                    Explore My Work
+
+                    <svg viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="2"
+                         stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14"/>
+                        <path d="m12 5 7 7-7 7"/>
+                    </svg>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- HERO SECTION END -->
+
+</body>
+</html>
+
+<style>
+/* ===== SKILLS SECTION ===== */
+
+.skills-section {
+    background: #f7f8fc;
+    padding: 100px 6%;
+    overflow: hidden;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+.skills-container {
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* Heading */
+
+.skills-heading {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.skills-label {
+    display: inline-block;
+    color: #7952c7;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.skills-heading h2 {
+    font-size: clamp(45px, 7vw, 78px);
+    font-weight: 850;
+    letter-spacing: -4px;
+    line-height: 1;
+    text-transform: uppercase;
+    color: #202033;
+    margin: 0;
+}
+
+.skills-heading h2 span {
+    color: #7850cf;
+}
+
+.skills-heading p {
+    max-width: 580px;
+    margin: 20px auto 0;
+    color: #777887;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Hanging Circles Layout */
+
+.skills-hanging-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0 25px;
+    align-items: start;
+    margin-top: 25px;
+}
+
+/* Individual hanging element */
+
+.skill-node {
+    --drop: 75px;
+    padding-top: var(--drop);
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.skill-node::before {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: var(--drop);
+    background: #b9bac1;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.skill-node::after {
+    content: "";
+    position: absolute;
+    top: calc(var(--drop) - 5px);
+    left: 50%;
+    transform: translateX(-50%);
+    width: 11px;
+    height: 11px;
+    background: #ffffff;
+    border: 2px solid var(--skill-color);
+    border-radius: 50%;
+    z-index: 3;
+}
+
+/* Circle */
+
+.skill-circle {
+    width: 100%;
+    max-width: 225px;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    background: var(--skill-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 28px;
+    position: relative;
+    color: white;
+    box-shadow: 0 20px 35px rgba(30, 35, 50, 0.13);
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+.skill-circle:hover {
+    transform: translateY(-9px) scale(1.035);
+    box-shadow: 0 25px 40px rgba(30, 35, 50, 0.20);
+}
+
+.skill-number {
+    font-size: 39px;
+    font-weight: 900;
+    line-height: 1;
+    margin-bottom: 13px;
+}
+
+.skill-divider {
+    width: 78%;
+    height: 1px;
+    background: rgba(255,255,255,0.65);
+    margin-bottom: 12px;
+}
+
+.skill-circle h3 {
+    font-size: 15px;
+    font-weight: 800;
+    margin: 0 0 8px;
+    line-height: 1.3;
+}
+
+.skill-circle p {
+    color: rgba(255,255,255,0.88);
+    font-size: 10px;
+    line-height: 1.55;
+    margin: 0;
+    max-width: 155px;
+}
+
+.skill-icon {
+    font-size: 33px;
+    line-height: 1;
+    margin-top: 12px;
+}
+
+/* Different hanging heights */
+
+.skill-node:nth-child(1) { --drop: 150px; }
+.skill-node:nth-child(2) { --drop: 60px; }
+.skill-node:nth-child(3) { --drop: 120px; }
+.skill-node:nth-child(4) { --drop: 35px; }
+.skill-node:nth-child(5) { --drop: 110px; }
+.skill-node:nth-child(6) { --drop: 45px; }
+.skill-node:nth-child(7) { --drop: 135px; }
+.skill-node:nth-child(8) { --drop: 55px; }
+
+/* Individual Colors */
+
+.skill-meta {
+    --skill-color: #ed3c18;
+}
+
+.skill-drop {
+    --skill-color: #08b9c5;
+}
+
+.skill-graphic {
+    --skill-color: #f2a000;
+}
+
+.skill-onpage {
+    --skill-color: #0877d9;
+}
+
+.skill-offpage {
+    --skill-color: #7925d3;
+}
+
+.skill-web {
+    --skill-color: #2d8293;
+}
+
+.skill-ai {
+    --skill-color: #db3767;
+}
+
+.skill-ecommerce {
+    --skill-color: #269b68;
+}
+
+/* Bottom Note */
+
+.skills-bottom {
+    text-align: center;
+    margin-top: 65px;
+    color: #777887;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+/* ===== TABLET ===== */
+
+@media (max-width: 1000px) {
+    .skills-hanging-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .skill-node:nth-child(n) {
+        --drop: 65px;
+    }
+
+    .skill-circle {
+        max-width: 210px;
+    }
+}
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 600px) {
+    .skills-section {
+        padding: 75px 5%;
+    }
+
+    .skills-heading h2 {
+        font-size: 45px;
+        letter-spacing: -2px;
+    }
+
+    .skills-heading p {
+        font-size: 13px;
+    }
+
+    .skills-hanging-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px 10px;
+        margin-top: 35px;
+    }
+
+    .skill-node:nth-child(n) {
+        --drop: 35px;
+    }
+
+    .skill-circle {
+        max-width: 180px;
+        padding: 19px;
+    }
+
+    .skill-number {
+        font-size: 31px;
+        margin-bottom: 9px;
+    }
+
+    .skill-circle h3 {
+        font-size: 13px;
+    }
+
+    .skill-circle p {
+        font-size: 9px;
+    }
+
+    .skill-icon {
+        font-size: 27px;
+        margin-top: 9px;
+    }
+
+    .skills-bottom {
+        margin-top: 35px;
+    }
+}
+
+@media (max-width: 370px) {
+    .skill-circle {
+        padding: 13px;
+    }
+
+    .skill-circle p {
+        font-size: 8px;
+    }
+}
+</style>
+
+
+<!-- ===== SKILLS SECTION HTML ===== -->
+
+<section class="skills-section" id="skills">
+
+    <div class="skills-container">
+
+        <!-- Section Heading -->
+
+        <div class="skills-heading">
+
+            <span class="skills-label">
+                02 / WHAT I BRING
+            </span>
+
+            <h2>
+                MY <span>SKILLS.</span>
+            </h2>
+
+            <p>
+                A combination of creativity, technology
+                and digital strategies that help me
+                create meaningful online experiences.
+            </p>
+
+        </div>
+
+
+        <!-- Hanging Skills Infographic -->
+
+        <div class="skills-hanging-grid">
+
+
+            <!-- 01 Meta Ads -->
+
+            <div class="skill-node skill-meta">
+                <div class="skill-circle">
+                    <div class="skill-number">01</div>
+                    <div class="skill-divider"></div>
+                    <h3>Meta Ads</h3>
+                    <p>
+                        Creating and managing advertising
+                        campaigns to reach the right audience.
+                    </p>
+                    <div class="skill-icon">📢</div>
+                </div>
+            </div>
+
+
+            <!-- 02 Dropshipping -->
+
+            <div class="skill-node skill-drop">
+                <div class="skill-circle">
+                    <div class="skill-number">02</div>
+                    <div class="skill-divider"></div>
+                    <h3>Dropshipping</h3>
+                    <p>
+                        Understanding online store operations
+                        and e-commerce business models.
+                    </p>
+                    <div class="skill-icon">📦</div>
+                </div>
+            </div>
+
+
+            <!-- 03 Graphic Designing -->
+
+            <div class="skill-node skill-graphic">
+                <div class="skill-circle">
+                    <div class="skill-number">03</div>
+                    <div class="skill-divider"></div>
+                    <h3>Graphic Designing</h3>
+                    <p>
+                        Creating engaging visuals and
+                        creative designs for digital platforms.
+                    </p>
+                    <div class="skill-icon">🎨</div>
+                </div>
+            </div>
+
+
+            <!-- 04 On-Page SEO -->
+
+            <div class="skill-node skill-onpage">
+                <div class="skill-circle">
+                    <div class="skill-number">04</div>
+                    <div class="skill-divider"></div>
+                    <h3>On-Page SEO</h3>
+                    <p>
+                        Optimizing website content,
+                        structure and page elements.
+                    </p>
+                    <div class="skill-icon">🔍</div>
+                </div>
+            </div>
+
+
+            <!-- 05 Off-Page SEO -->
+
+            <div class="skill-node skill-offpage">
+                <div class="skill-circle">
+                    <div class="skill-number">05</div>
+                    <div class="skill-divider"></div>
+                    <h3>Off-Page SEO</h3>
+                    <p>
+                        Improving website authority
+                        and building quality backlinks.
+                    </p>
+                    <div class="skill-icon">🔗</div>
+                </div>
+            </div>
+
+
+            <!-- 06 Website Development -->
+
+            <div class="skill-node skill-web">
+                <div class="skill-circle">
+                    <div class="skill-number">06</div>
+                    <div class="skill-divider"></div>
+                    <h3>Website Development</h3>
+                    <p>
+                        Developing business, portfolio
+                        and professional websites.
+                    </p>
+                    <div class="skill-icon">💻</div>
+                </div>
+            </div>
+
+
+            <!-- 07 AI-Based Development -->
+
+            <div class="skill-node skill-ai">
+                <div class="skill-circle">
+                    <div class="skill-number">07</div>
+                    <div class="skill-divider"></div>
+                    <h3>AI-Based Development</h3>
+                    <p>
+                        Building modern websites using
+                        AI-assisted coding workflows.
+                    </p>
+                    <div class="skill-icon">🤖</div>
+                </div>
+            </div>
+
+
+            <!-- 08 Ecommerce Development -->
+
+            <div class="skill-node skill-ecommerce">
+                <div class="skill-circle">
+                    <div class="skill-number">08</div>
+                    <div class="skill-divider"></div>
+                    <h3>E-commerce Development</h3>
+                    <p>
+                        Creating online stores with
+                        product pages and shopping features.
+                    </p>
+                    <div class="skill-icon">🛒</div>
+                </div>
+            </div>
+
+
+        </div>
+
+        <div class="skills-bottom">
+            LEARN · CREATE · INNOVATE · GROW
+        </div>
+
+    </div>
+
+</section>
+
+<style>
+/* =====================================
+   EXPERTISE SECTION
+===================================== */
+
+.expertise-section {
+    background: #f7f7fa;
+    padding: 55px 3% 65px;
+    overflow: hidden;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    position: relative;
+    isolation: isolate;
+}
+
+/* BACKGROUND WATERMARK */
+
+.expertise-section::before {
+    content: "EXPERTISE";
+    position: absolute;
+    top: 34%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-12deg);
+    font-size: clamp(100px, 19vw, 260px);
+    font-weight: 900;
+    letter-spacing: 12px;
+    color: rgba(128, 82, 207, .035);
+    white-space: nowrap;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.expertise-section::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(
+        rgba(128, 82, 207, .13) 1px,
+        transparent 1px
+    );
+    background-size: 30px 30px;
+    opacity: .28;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.expertise-container {
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    position: relative;
+}
+
+/* =====================================
+   HEADING
+===================================== */
+
+.expertise-heading {
+    text-align: center;
+    margin-bottom: 75px;
+    position: relative;
+}
+
+.expertise-heading h2 {
+    font-size: clamp(42px, 6vw, 70px);
+    color: #292936;
+    font-weight: 850;
+    letter-spacing: -3px;
+    margin: 12px 0 15px;
+    line-height: 1.1;
+}
+
+.expertise-heading h2 strong {
+    color: #8052cf;
+}
+
+.expertise-heading h2 .heading-extra {
+    display: inline-block;
+    color: #353541;
+    font-size: .48em;
+    font-weight: 750;
+    letter-spacing: 1px;
+    margin-left: 8px;
+    vertical-align: middle;
+}
+
+.expertise-heading p {
+    max-width: 760px;
+    margin: 0 auto;
+    color: #777780;
+    line-height: 1.85;
+    font-size: 15px;
+}
+
+/* SMALL HEADING UNDERLINE */
+
+.heading-line {
+    width: 75px;
+    height: 4px;
+    border-radius: 10px;
+    margin: 22px auto 0;
+    background: linear-gradient(
+        90deg,
+        #ed2029,
+        #f2ce00,
+        #20a6d2,
+        #8052cf
+    );
+}
+
+/* =====================================
+   CIRCULAR GRID
+===================================== */
+
+.expertise-flow {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 75px;
+    position: relative;
+}
+
+/* EACH CONNECTED ROW */
+
+.expertise-pair {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 55px;
+    align-items: center;
+    justify-items: center;
+    position: relative;
+}
+
+/* HORIZONTAL CONNECTING LINE */
+
+.expertise-pair::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 100px;
+    height: 3px;
+    transform: translate(-50%, -50%);
+    background: linear-gradient(
+        90deg,
+        #ed2029,
+        #f2ce00,
+        #20a6d2,
+        #8052cf
+    );
+    border-radius: 10px;
+    z-index: 0;
+}
+
+/* CENTER ARROW */
+
+.expertise-pair::after {
+    content: "›";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 27px;
+    height: 27px;
+    border-radius: 50%;
+    background: #fff;
+    color: #8052cf;
+    border: 2px solid #d9c8f3;
+    box-shadow: 0 3px 10px rgba(0,0,0,.08);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1;
+    z-index: 3;
+}
+
+/* =====================================
+   CIRCULAR CARDS
+===================================== */
+
+.expertise-card {
+    width: 100%;
+    max-width: 500px;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    border: 12px solid var(--color);
+    background: #fff;
+    box-shadow:
+        inset -20px -7px 28px rgba(0,0,0,.14),
+        inset 8px 8px 20px rgba(0,0,0,.035),
+        0 8px 22px rgba(0,0,0,.07);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    transition: transform .3s ease, box-shadow .3s ease;
+    z-index: 2;
+}
+
+/* CONTENT */
+
+.expertise-content {
+    width: 100%;
+    padding: 35px 55px;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 1;
+}
+
+.expertise-content .exp-number {
+    display: block;
+    color: var(--color);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.expertise-content h3 {
+    color: #33333d;
+    font-size: 25px;
+    font-weight: 800;
+    line-height: 1.3;
+    margin: 0 0 14px;
+}
+
+.expertise-content p {
+    color: #777780;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+    max-width: 330px;
+}
+
+/* =====================================
+   COLOUR THEMES
+===================================== */
+
+.business {
+    --color: #ed2029;
+}
+
+.portfolio {
+    --color: #f2ce00;
+}
+
+.ecommerce {
+    --color: #20a6d2;
+}
+
+.ai-development {
+    --color: #8052cf;
+}
+
+/* HOVER */
+
+.expertise-card:hover {
+    transform: translateY(-6px);
+    box-shadow:
+        inset -20px -7px 28px rgba(0,0,0,.14),
+        0 16px 32px rgba(0,0,0,.13);
+}
+
+/* =====================================
+   CONNECTING LINE BETWEEN ROWS
+===================================== */
+
+.expertise-row-connector {
+    width: 100%;
+    height: 1px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin: -35px 0;
+    z-index: 1;
+}
+
+.expertise-row-connector::before {
+    content: "";
+    width: 65%;
+    height: 2px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #ed2029,
+        #f2ce00,
+        #20a6d2,
+        #8052cf,
+        transparent
+    );
+    opacity: .5;
+}
+
+.expertise-row-connector span {
+    position: absolute;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: #fff;
+    border: 3px solid #8052cf;
+    box-shadow: 0 2px 8px rgba(0,0,0,.1);
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .expertise-section {
+        padding: 45px 4%;
+    }
+
+    .expertise-pair {
+        gap: 35px;
+    }
+
+    .expertise-card {
+        max-width: 430px;
+    }
+
+    .expertise-content {
+        padding: 30px 40px;
+    }
+
+    .expertise-content h3 {
+        font-size: 21px;
+    }
+
+    .expertise-content p {
+        font-size: 13px;
+    }
+
+    .expertise-pair::before {
+        width: 65px;
+    }
+
+    .expertise-flow {
+        gap: 65px;
+    }
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 650px) {
+
+    .expertise-section {
+        padding: 35px 5% 45px;
+    }
+
+    .expertise-section::before {
+        font-size: 85px;
+        letter-spacing: 5px;
+        top: 35%;
+    }
+
+    .expertise-heading {
+        margin-bottom: 50px;
+    }
+
+    .expertise-heading h2 {
+        font-size: 38px;
+        letter-spacing: -2px;
+    }
+
+    .expertise-heading h2 .heading-extra {
+        display: block;
+        font-size: 16px;
+        margin: 10px 0 0;
+    }
+
+    .expertise-heading p {
+        font-size: 13px;
+    }
+
+    .expertise-flow {
+        gap: 55px;
+    }
+
+    .expertise-pair {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 45px;
+    }
+
+    .expertise-pair::before {
+        width: 2px;
+        height: 45px;
+        top: 50%;
+        left: 50%;
+        background: linear-gradient(
+            180deg,
+            #ed2029,
+            #f2ce00,
+            #20a6d2,
+            #8052cf
+        );
+    }
+
+    .expertise-pair::after {
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%) rotate(90deg);
+    }
+
+    .expertise-card {
+        width: min(100%, 360px);
+        max-width: 360px;
+        border-width: 9px;
+    }
+
+    .expertise-content {
+        padding: 25px 35px;
+    }
+
+    .expertise-content .exp-number {
+        font-size: 8px;
+        letter-spacing: 1px;
+        margin-bottom: 8px;
+    }
+
+    .expertise-content h3 {
+        font-size: 18px;
+        margin-bottom: 9px;
+    }
+
+    .expertise-content p {
+        font-size: 11px;
+        line-height: 1.65;
+    }
+
+    .expertise-row-connector {
+        margin: -25px 0;
+    }
+
+    .expertise-row-connector::before {
+        width: 45%;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 370px) {
+
+    .expertise-card {
+        width: min(100%, 310px);
+    }
+
+    .expertise-content {
+        padding: 22px 28px;
+    }
+
+    .expertise-content h3 {
+        font-size: 15px;
+    }
+
+    .expertise-content p {
+        font-size: 10px;
+    }
+
+    .expertise-heading h2 {
+        font-size: 34px;
+    }
+}
+</style>
+
+
+<!-- =====================================
+     EXPERTISE SECTION HTML
+===================================== -->
+
+<section class="expertise-section" id="expertise">
+
+    <div class="expertise-container">
+
+        <!-- HEADING -->
+
+        <div class="expertise-heading">
+
+            <h2>
+                MY <strong>EXPERTISE.</strong>
+                <span class="heading-extra">DIGITAL SOLUTIONS</span>
+            </h2>
+
+            <p>
+                Turning creative ideas into powerful digital experiences.
+                I specialize in building modern, functional and user-friendly
+                websites that help businesses grow, showcase professional
+                identities and create meaningful online experiences.
+            </p>
+
+            <div class="heading-line"></div>
+
+        </div>
+
+
+        <!-- CIRCULAR CONNECTED GRID -->
+
+        <div class="expertise-flow">
+
+
+            <!-- FIRST ROW -->
+
+            <div class="expertise-pair">
+
+
+                <!-- BUSINESS WEBSITE -->
+
+                <div class="expertise-card business">
+
+                    <div class="expertise-content">
+
+                        <span class="exp-number">
+                            BUSINESS SOLUTIONS
+                        </span>
+
+                        <h3>Business Website Development</h3>
+
+                        <p>
+                            Professional and modern business websites
+                            designed to showcase company profiles,
+                            highlight services, communicate brand values
+                            and establish a strong, credible online presence
+                            that helps businesses connect with their audience.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PORTFOLIO WEBSITE -->
+
+                <div class="expertise-card portfolio">
+
+                    <div class="expertise-content">
+
+                        <span class="exp-number">
+                            PERSONAL BRANDING
+                        </span>
+
+                        <h3>Portfolio Website Development</h3>
+
+                        <p>
+                            Creative and visually engaging portfolio
+                            websites that showcase individual skills,
+                            achievements, projects and professional
+                            experience while building a memorable
+                            personal brand and highlighting unique talents.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- BETWEEN ROWS CONNECTOR -->
+
+            <div class="expertise-row-connector">
+                <span></span>
+            </div>
+
+
+            <!-- SECOND ROW -->
+
+            <div class="expertise-pair">
+
+
+                <!-- E-COMMERCE WEBSITE -->
+
+                <div class="expertise-card ecommerce">
+
+                    <div class="expertise-content">
+
+                        <span class="exp-number">
+                            ONLINE BUSINESS
+                        </span>
+
+                        <h3>E-commerce Website Development</h3>
+
+                        <p>
+                            Fully functional and user-friendly online
+                            stores featuring organized product catalogs,
+                            shopping carts, secure purchasing experiences
+                            and smooth navigation, helping businesses
+                            showcase products and grow their online sales.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- AI DEVELOPMENT -->
+
+                <div class="expertise-card ai-development">
+
+                    <div class="expertise-content">
+
+                        <span class="exp-number">
+                            NEXT-GEN TECHNOLOGY
+                        </span>
+
+                        <h3>AI-Based Website Development</h3>
+
+                        <p>
+                            Modern and innovative websites developed
+                            using AI-assisted coding workflows, intelligent
+                            development tools and creative technologies
+                            to build efficient, functional and customized
+                            digital experiences with smarter development
+                            approaches.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<style>
+/* =====================================
+   EDUCATION SECTION
+===================================== */
+
+.education-section {
+    position: relative;
+    padding: 65px 4% 80px;
+    overflow: hidden;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    background:
+        radial-gradient(circle at 10% 20%, rgba(244,190,80,.10), transparent 30%),
+        radial-gradient(circle at 90% 80%, rgba(80,190,190,.12), transparent 30%),
+        #f8f8fb;
+    isolation: isolate;
+}
+
+.education-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    position: relative;
+    box-sizing: border-box;
+}
+
+/* BACKGROUND WATERMARK */
+
+.education-section::before {
+    content: "EDUCATION";
+    position: absolute;
+    top: 43%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-12deg);
+    font-size: clamp(90px, 18vw, 230px);
+    font-weight: 900;
+    letter-spacing: 12px;
+    color: rgba(92, 105, 160, .035);
+    white-space: nowrap;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.education-section::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(
+        rgba(110,120,150,.16) 1px,
+        transparent 1px
+    );
+    background-size: 28px 28px;
+    opacity: .3;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* =====================================
+   SECTION HEADING
+===================================== */
+
+.education-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.education-heading .education-label {
+    color: #8052cf;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.education-heading h2 {
+    font-size: clamp(36px, 5.5vw, 64px);
+    font-weight: 850;
+    color: #292936;
+    letter-spacing: -2.5px;
+    line-height: 1.15;
+    margin: 13px 0 17px;
+}
+
+.education-heading h2 strong {
+    color: #8052cf;
+}
+
+.education-heading p {
+    max-width: 720px;
+    margin: auto;
+    color: #777780;
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+.education-heading .heading-line {
+    width: 75px;
+    height: 4px;
+    border-radius: 10px;
+    margin: 22px auto 0;
+    background: linear-gradient(
+        90deg,
+        #f4b82e,
+        #20bdb7,
+        #ef5744
+    );
+}
+
+/* =====================================
+   TIMELINE LAYOUT
+===================================== */
+
+.education-timeline {
+    max-width: 1050px;
+    margin: auto;
+    position: relative;
+    padding: 15px 0 30px;
+    min-height: 780px;
+    box-sizing: border-box;
+}
+
+/* =====================================
+   CENTRAL PENCIL
+===================================== */
+
+.education-pencil {
+    position: absolute;
+    width: 112px;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 3;
+    pointer-events: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* PENCIL ERASER */
+
+.pencil-eraser {
+    width: 112px;
+    height: 85px;
+    flex: 0 0 85px;
+    background: linear-gradient(
+        90deg,
+        #e83f9b,
+        #ff69b6 48%,
+        #d82d8a
+    );
+    border-radius: 48% 48% 12% 12% / 25% 25% 12% 12%;
+    box-shadow:
+        inset 0 -9px 8px rgba(0,0,0,.12),
+        0 7px 13px rgba(0,0,0,.12);
+    position: relative;
+    z-index: 2;
+}
+
+.pencil-eraser::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -12px;
+    width: 100%;
+    height: 20px;
+    background: linear-gradient(
+        90deg,
+        #c6c6c6,
+        #f3f3f3,
+        #a9a9a9
+    );
+    border-radius: 0 0 35% 35%;
+    box-shadow: 0 4px 5px rgba(0,0,0,.15);
+}
+
+/* PENCIL METAL */
+
+.pencil-metal {
+    width: 112px;
+    height: 24px;
+    flex: 0 0 24px;
+    margin-top: 3px;
+    background: repeating-linear-gradient(
+        180deg,
+        #a5a5a5 0px,
+        #eeeeee 5px,
+        #777 8px,
+        #dcdcdc 11px
+    );
+    position: relative;
+    z-index: 2;
+}
+
+/* PENCIL BODY */
+
+.pencil-body {
+    flex: 1 1 auto;
+    width: 112px;
+    min-height: 0;
+    background: linear-gradient(
+        90deg,
+        #d99816 0%,
+        #ffc83c 25%,
+        #f3a91f 50%,
+        #d98c13 100%
+    );
+    position: relative;
+    box-shadow:
+        inset 10px 0 12px rgba(255,255,255,.2),
+        inset -10px 0 12px rgba(0,0,0,.12),
+        0 8px 20px rgba(0,0,0,.12);
+}
+
+.pencil-body::before {
+    content: "";
+    position: absolute;
+    left: 25%;
+    top: 0;
+    width: 3px;
+    height: 100%;
+    background: rgba(255,255,255,.22);
+}
+
+.pencil-body::after {
+    content: "";
+    position: absolute;
+    right: 25%;
+    top: 0;
+    width: 3px;
+    height: 100%;
+    background: rgba(0,0,0,.10);
+}
+
+/* COMPLETE PENCIL TIP */
+
+.pencil-tip {
+    width: 112px;
+    height: 115px;
+    flex: 0 0 115px;
+    position: relative;
+    background: linear-gradient(
+        90deg,
+        #c58b40 0%,
+        #f6d7a1 48%,
+        #c28b45 100%
+    );
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        50% 100%
+    );
+    filter: drop-shadow(0 8px 6px rgba(0,0,0,.16));
+}
+
+/* GRAPHITE POINT */
+
+.pencil-tip::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 40%;
+    width: 20%;
+    height: 32%;
+    background: linear-gradient(
+        90deg,
+        #171717,
+        #444,
+        #111
+    );
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        50% 100%
+    );
+}
+
+/* =====================================
+   EDUCATION BANNERS
+===================================== */
+
+.education-item {
+    width: 100%;
+    min-height: 210px;
+    display: grid;
+    grid-template-columns: 1fr 112px 1fr;
+    align-items: center;
+    position: relative;
+    margin-bottom: 45px;
+}
+
+/* CENTER JOINT */
+
+.education-joint {
+    grid-column: 2;
+    grid-row: 1;
+    width: 112px;
+    height: 85px;
+    position: relative;
+    z-index: 4;
+    background: linear-gradient(
+        90deg,
+        #d89a1e,
+        #ffc947,
+        #d58d15
+    );
+    clip-path: polygon(
+        0 15%,
+        50% 0,
+        100% 15%,
+        100% 85%,
+        50% 100%,
+        0 85%
+    );
+}
+
+.education-joint::before {
+    content: "";
+    position: absolute;
+    width: 35px;
+    height: 12px;
+    background: #302d29;
+    border-radius: 50%;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* LEFT RIBBON */
+
+.education-item.left .education-ribbon {
+    grid-column: 1;
+    padding: 24px 38px 24px 65px;
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        88% 50%,
+        100% 100%,
+        0 100%,
+        12% 50%
+    );
+    background: var(--edu-color);
+}
+
+.education-item.left .education-ribbon-inner {
+    background: #fff;
+    width: 100%;
+    min-height: 125px;
+    padding: 20px 30px 20px 35px;
+    box-sizing: border-box;
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        88% 50%,
+        100% 100%,
+        0 100%,
+        12% 50%
+    );
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* RIGHT RIBBON */
+
+.education-item.right .education-ribbon {
+    grid-column: 3;
+    padding: 24px 65px 24px 38px;
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        88% 50%,
+        100% 100%,
+        0 100%,
+        12% 50%
+    );
+    background: var(--edu-color);
+}
+
+.education-item.right .education-ribbon-inner {
+    background: #fff;
+    width: 100%;
+    min-height: 125px;
+    padding: 20px 35px 20px 30px;
+    box-sizing: border-box;
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        88% 50%,
+        100% 100%,
+        0 100%,
+        12% 50%
+    );
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* =====================================
+   TEXT
+===================================== */
+
+.education-ribbon-inner h3 {
+    color: #33333d;
+    font-size: 19px;
+    font-weight: 850;
+    margin: 0 0 7px;
+    line-height: 1.3;
+    text-align: center;
+}
+
+.education-ribbon-inner .education-year {
+    display: block;
+    color: var(--edu-color);
+    font-size: 11px;
+    font-weight: 850;
+    letter-spacing: 1.5px;
+    margin-bottom: 7px;
+    text-align: center;
+}
+
+.education-ribbon-inner p {
+    color: #777780;
+    font-size: 12px;
+    line-height: 1.65;
+    margin: 0;
+    text-align: center;
+    max-width: 330px;
+}
+
+/* INSTITUTE NAME */
+
+.education-institute {
+    display: block;
+    color: var(--edu-color);
+    font-size: 11px;
+    font-weight: 800;
+    margin-top: 9px;
+    text-align: center;
+}
+
+/* =====================================
+   COLOURS
+===================================== */
+
+.edu-matric {
+    --edu-color: #f2b92f;
+}
+
+.edu-inter {
+    --edu-color: #19bcb7;
+}
+
+.edu-diploma {
+    --edu-color: #ed5945;
+}
+
+/* =====================================
+   DECORATIVE DETAILS
+===================================== */
+
+.education-deco {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.education-deco.one {
+    width: 17px;
+    height: 17px;
+    background: #f2b92f;
+    top: 10%;
+    left: 7%;
+    opacity: .65;
+}
+
+.education-deco.two {
+    width: 12px;
+    height: 12px;
+    background: #19bcb7;
+    top: 45%;
+    right: 8%;
+    opacity: .7;
+}
+
+.education-deco.three {
+    width: 22px;
+    height: 22px;
+    border: 4px solid #ed5945;
+    bottom: 10%;
+    left: 12%;
+    opacity: .5;
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 850px) {
+
+    .education-section {
+        padding: 45px 3%;
+    }
+
+    .education-timeline {
+        max-width: 760px;
+        min-height: 740px;
+    }
+
+    .education-item {
+        grid-template-columns: 1fr 85px 1fr;
+        min-height: 190px;
+        margin-bottom: 35px;
+    }
+
+    .education-pencil {
+        width: 85px;
+    }
+
+    .pencil-eraser,
+    .pencil-metal,
+    .pencil-body,
+    .pencil-tip {
+        width: 85px;
+    }
+
+    .pencil-tip {
+        height: 95px;
+        flex-basis: 95px;
+    }
+
+    .education-joint {
+        width: 85px;
+    }
+
+    .education-item.left .education-ribbon {
+        padding: 15px 22px 15px 38px;
+    }
+
+    .education-item.right .education-ribbon {
+        padding: 15px 38px 15px 22px;
+    }
+
+    .education-ribbon-inner h3 {
+        font-size: 16px;
+    }
+
+    .education-ribbon-inner p {
+        font-size: 11px;
+    }
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .education-section {
+        padding: 38px 5% 50px;
+    }
+
+    .education-heading {
+        margin-bottom: 40px;
+    }
+
+    .education-heading h2 {
+        font-size: 35px;
+        letter-spacing: -1.5px;
+    }
+
+    .education-heading p {
+        font-size: 13px;
+    }
+
+    .education-timeline {
+        padding: 0 0 20px;
+        min-height: 0;
+    }
+
+    /* PENCIL ON LEFT SIDE */
+
+    .education-pencil {
+        width: 42px;
+        min-height: 0;
+        top: 0;
+        bottom: 0;
+        left: 21px;
+        transform: none;
+    }
+
+    .pencil-eraser {
+        width: 42px;
+        height: 35px;
+        flex-basis: 35px;
+    }
+
+    .pencil-metal {
+        width: 42px;
+        height: 12px;
+        flex-basis: 12px;
+    }
+
+    .pencil-body {
+        width: 42px;
+        flex: 1 1 auto;
+        min-height: 0;
+    }
+
+    .pencil-tip {
+        width: 42px;
+        height: 55px;
+        flex-basis: 55px;
+    }
+
+    /* MOBILE CONTENT */
+
+    .education-item {
+        display: grid;
+        grid-template-columns: 42px minmax(0, 1fr);
+        min-height: 160px;
+        margin-bottom: 35px;
+        gap: 12px;
+    }
+
+    .education-joint {
+        grid-column: 1;
+        width: 42px;
+        height: 45px;
+        grid-row: 1;
+        margin-top: 0;
+    }
+
+    .education-joint::before {
+        width: 18px;
+        height: 7px;
+        top: 5px;
+    }
+
+    .education-item.left .education-ribbon,
+    .education-item.right .education-ribbon {
+        grid-column: 2;
+        padding: 12px 12px 12px 18px;
+        clip-path: polygon(
+            0 0,
+            100% 0,
+            100% 100%,
+            0 100%,
+            10% 50%
+        );
+    }
+
+    .education-item.left .education-ribbon-inner,
+    .education-item.right .education-ribbon-inner {
+        padding: 16px 16px 16px 25px;
+        clip-path: polygon(
+            0 0,
+            100% 0,
+            100% 100%,
+            0 100%,
+            10% 50%
+        );
+        min-height: 125px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .education-ribbon-inner h3 {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .education-ribbon-inner .education-year {
+        font-size: 9px;
+        text-align: center;
+    }
+
+    .education-ribbon-inner p {
+        font-size: 10px;
+        line-height: 1.55;
+        text-align: center;
+    }
+
+    .education-institute {
+        font-size: 10px;
+        text-align: center;
+    }
+
+    .education-deco.one {
+        left: 2%;
+    }
+
+    .education-deco.two {
+        right: 2%;
+    }
+}
+</style>
+
+
+<!-- =====================================
+     EDUCATION SECTION HTML
+===================================== -->
+
+<section class="education-section" id="education">
+
+    <div class="education-deco one"></div>
+    <div class="education-deco two"></div>
+    <div class="education-deco three"></div>
+
+    <div class="education-container">
+
+        <!-- CREATIVE HEADING -->
+
+        <div class="education-heading">
+
+            <span class="education-label">
+                EDUCATION & QUALIFICATIONS
+            </span>
+
+            <h2>
+                LEARNING THAT
+                <strong>SHAPED MY JOURNEY.</strong>
+            </h2>
+
+            <p>
+                Every step in my educational journey has helped me
+                build knowledge, develop new skills and strengthen
+                my foundation. From academic studies to professional
+                IT training, each qualification has contributed to
+                my personal and professional growth.
+            </p>
+
+            <div class="heading-line"></div>
+
+        </div>
+
+
+        <!-- EDUCATION TIMELINE -->
+
+        <div class="education-timeline">
+
+            <!-- CENTRAL PENCIL -->
+
+            <div class="education-pencil">
+
+                <div class="pencil-eraser"></div>
+
+                <div class="pencil-metal"></div>
+
+                <div class="pencil-body"></div>
+
+                <div class="pencil-tip"></div>
+
+            </div>
+
+
+            <!-- MATRIC -->
+
+            <div class="education-item right edu-matric">
+
+                <div class="education-joint"></div>
+
+                <div class="education-ribbon">
+
+                    <div class="education-ribbon-inner">
+
+                        <span class="education-year">
+                            2017
+                        </span>
+
+                        <h3>Matriculation</h3>
+
+                        <p>
+                            Completed my Matriculation education,
+                            building a strong academic foundation
+                            and developing essential knowledge
+                            for my further studies.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- INTERMEDIATE -->
+
+            <div class="education-item left edu-inter">
+
+                <div class="education-joint"></div>
+
+                <div class="education-ribbon">
+
+                    <div class="education-ribbon-inner">
+
+                        <span class="education-year">
+                            2019
+                        </span>
+
+                        <h3>Intermediate</h3>
+
+                        <p>
+                            Completed my Intermediate education,
+                            further strengthening my academic
+                            understanding and preparing myself
+                            for future learning opportunities.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- DIPLOMA IN IT -->
+
+            <div class="education-item right edu-diploma">
+
+                <div class="education-joint"></div>
+
+                <div class="education-ribbon">
+
+                    <div class="education-ribbon-inner">
+
+                        <span class="education-year">
+                            2025
+                        </span>
+
+                        <h3>Diploma in IT</h3>
+
+                        <p>
+                            Completed a Diploma in Information
+                            Technology, gaining valuable technical
+                            knowledge and developing a foundation
+                            for my journey in the digital world.
+                        </p>
+
+                        <span class="education-institute">
+                            Seekho Pakistan by Apex
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="previous-work" id="selected-works">
+
+  <!-- PORTFOLIO HEADING -->
+  <div class="pw-hero">
+    <div class="pw-title-area">
+      <h2>PORTFOLIO</h2>
+      <div class="pw-yellow-line"></div>
+
+      <div class="pw-subtitle">
+        <span>Website Development</span>
+        <span class="pw-divider">|</span>
+        <span>Digital Creativity</span>
+      </div>
+
+      <div class="pw-handwriting">Designing Digital Experiences</div>
+    </div>
+  </div>
+
+  <!-- INTRODUCTION -->
+  <div class="pw-intro">
+    <span class="pw-label">MY PREVIOUS WORK</span>
+    <h3>Ideas Into <span>Digital Reality.</span></h3>
+    <p>
+      From professional business websites to creative digital solutions,
+      explore some of the projects I've designed and developed.
+    </p>
+  </div>
+
+  <!-- CONTINUOUS PROJECT SLIDER -->
+  <div class="pw-slider">
+    <div class="pw-track">
+
+      <!-- ================= ORIGINAL PROJECTS ================= -->
+
+      <!-- 1. ABRO EDUCATION -->
+      <a class="pw-project" href="https://abroeducation.com/" target="_blank" rel="noopener noreferrer">
+        <div class="pw-project-image">
+          <img src="https://abroeducation.com/wp-content/uploads/2026/09/IELTS-PTE-Study-Abroad-Consultants.webp"
+               alt="Abro Education website design">
+          <span class="pw-view">VIEW WEBSITE ↗</span>
+        </div>
+        <div class="pw-project-info">
+          <span>COMPLETE WEBSITE</span>
+          <h4>Abro Education</h4>
+          <p>Education & Study Abroad</p>
+        </div>
+      </a>
+
+      <!-- 2. MADAWA - SHORT HEIGHT -->
+      <a class="pw-project" href="https://madawahealthcare.com/short-height-problem-2/" target="_blank" rel="noopener noreferrer">
+        <div class="pw-project-image pw-short-image">
+          <img src="https://madawahealthcare.com/wp-content/uploads/2026/11/short-height-problem.jpg"
+               alt="Madawa Healthcare stethoscope visual">
+          <span class="pw-view">VIEW PAGE ↗</span>
+        </div>
+        <div class="pw-project-info">
+          <span>MADAWA • PAGE 01</span>
+          <h4>Short Height Problem</h4>
+          <p>Healthcare Information Page</p>
+        </div>
+      </a>
+
+      <!-- 3. ASTEC - PAGE 1 -->
+      <a class="pw-project" href="https://astec.pk/screw-air-compressor-parts-and-repairing-services-2/" target="_blank" rel="noopener noreferrer">
+        <div class="pw-project-image">
+          <img src="https://astec.pk/wp-content/uploads/2026/07/screw-air-compressor-parts-and-repairing-services.jpg"
+               alt="ASTEC compressor parts and repair">
+          <span class="pw-view">VIEW PAGE ↗</span>
+        </div>
+        <div class="pw-project-info">
+          <span>ASTEC • PAGE 01</span>
+          <h4>Compressor Parts & Repair</h4>
+          <p>Industrial Service Page</p>
+        </div>
+      </a>
+
+      <!-- 4. MADAWA - WOMEN'S HEALTH -->
+      <a class="pw-project" href="https://madawahealthcare.com/womens-health-issues/" target="_blank" rel="noopener noreferrer">
+        <div class="pw-project-image">
+          <img src="https://madawahealthcare.com/wp-content/uploads/2026/11/Homeopathic-Consultancy.jpg"
+               alt="Madawa Healthcare website visual">
+          <span class="pw-view">VIEW PAGE ↗</span>
+        </div>
+        <div class="pw-project-info">
+          <span>MADAWA • PAGE 02</span>
+          <h4>Women's Health Issues</h4>
+          <p>Healthcare Information Page</p>
+        </div>
+      </a>
+
+      <!-- 5. ASTEC - PAGE 2 -->
+      <a class="pw-project" href="https://astec.pk/screw-air-compressors-spare-parts-expert-repair-services/" target="_blank" rel="noopener noreferrer">
+        <div class="pw-project-image">
+          <img src="https://astec.pk/wp-content/uploads/2026/11/screw-air-compressors-spare-parts-expert-repair-services-1.jpg"
+               alt="ASTEC compressor spare parts and expert repair">
+          <span class="pw-view">VIEW PAGE ↗</span>
+        </div>
+        <div class="pw-project-info">
+          <span>ASTEC • PAGE 02</span>
+          <h4>Spare Parts & Expert Repair</h4>
+          <p>Industrial Service Page</p>
+        </div>
+      </a>
+
+      <!-- 6. MADAWA - SERVICES -->
+      <a class="pw-project" href="https://madawahealthcare.com/services/" target="_blank" rel="noopener noreferrer">
+
+        <div class="pw-project-image pw-services-image">
+          <div class="pw-services-preview">
+
+            <!-- SERVICE 01 -->
+            <div class="pw-service-box service-red">
+              <div class="pw-service-heading">
+                <strong>01</strong>
+                <span>FIRST CONTACT</span>
+              </div>
+
+              <div class="pw-service-content">
+                <div class="pw-service-illustration">
+                  <svg viewBox="0 0 100 100" aria-hidden="true">
+                    <circle cx="50" cy="50" r="45" fill="#fff0ed"/>
+                    <circle cx="34" cy="39" r="12" fill="#ad765b"/>
+                    <path d="M21 38 Q22 15 39 22 Q48 29 44 41Z" fill="#302522"/>
+                    <path d="M18 83 Q19 56 34 54 Q50 56 52 83Z" fill="#f16d56"/>
+                    <circle cx="69" cy="39" r="12" fill="#b87c5c"/>
+                    <path d="M57 37 Q59 17 74 24 Q84 29 80 41Z" fill="#302522"/>
+                    <path d="M55 83 Q56 57 70 54 Q84 57 88 83Z" fill="#fff"/>
+                    <path d="M64 57 L70 68 L77 57" fill="none" stroke="#56a9d9" stroke-width="2"/>
+                    <path d="M17 15 Q17 7 25 7 H48 Q56 7 56 15 V26 H32 L23 33 V26 Q17 26 17 15Z" fill="#fff" stroke="#e96e5b" stroke-width="2"/>
+                    <circle cx="29" cy="17" r="1.5" fill="#e96e5b"/>
+                    <circle cx="36" cy="17" r="1.5" fill="#e96e5b"/>
+                    <circle cx="43" cy="17" r="1.5" fill="#e96e5b"/>
+                  </svg>
+                </div>
+
+                <div>
+                  <h4>Tell Us What You're Experiencing.</h4>
+                  <p>Share your concerns and symptoms with our healthcare team.</p>
+                  <b>Read More&nbsp; +</b>
+                </div>
+              </div>
+            </div>
+
+            <!-- SERVICE 02 -->
+            <div class="pw-service-box service-blue">
+              <div class="pw-service-heading">
+                <strong>02</strong>
+                <span>ACTIVE LISTENING</span>
+              </div>
+
+              <div class="pw-service-content">
+                <div class="pw-service-illustration">
+                  <svg viewBox="0 0 100 100" aria-hidden="true">
+                    <circle cx="50" cy="50" r="45" fill="#e8f7fc"/>
+                    <circle cx="47" cy="37" r="13" fill="#b87b5d"/>
+                    <path d="M34 37 Q35 15 51 20 Q62 25 59 39Z" fill="#352a25"/>
+                    <path d="M22 83 Q24 55 47 53 Q70 55 73 83Z" fill="#079bda"/>
+                    <path d="M39 56 L47 70 L56 56" fill="none" stroke="#fff" stroke-width="3"/>
+                    <path d="M47 69 L47 80" stroke="#fff" stroke-width="2"/>
+                    <circle cx="78" cy="31" r="10" fill="#ffe3d7" stroke="#dcaa96" stroke-width="2"/>
+                    <path d="M78 25 Q87 27 83 35 L79 40" fill="none" stroke="#c88d78" stroke-width="2"/>
+                    <path d="M78 46 V49" stroke="#c88d78" stroke-width="2"/>
+                    <circle cx="78" cy="54" r="2" fill="#c88d78"/>
+                  </svg>
+                </div>
+
+                <div>
+                  <h4>We Listen Before We Guide.</h4>
+                  <p>Understand your concerns and medical history.</p>
+                  <b>Read More&nbsp; +</b>
+                </div>
+              </div>
+            </div>
+
+            <!-- SERVICE 03 -->
+            <div class="pw-service-box service-pink">
+              <div class="pw-service-heading">
+                <strong>03</strong>
+                <span>HEALTH REVIEW</span>
+              </div>
+
+              <div class="pw-service-content">
+                <div class="pw-service-illustration">
+                  <svg viewBox="0 0 100 100" aria-hidden="true">
+                    <circle cx="50" cy="50" r="45" fill="#fff0fa"/>
+                    <rect x="24" y="19" width="48" height="65" rx="6" fill="#fff" stroke="#e83cb7" stroke-width="2"/>
+                    <rect x="39" y="15" width="20" height="8" rx="3" fill="#e83cb7"/>
+                    <path d="M34 40 H63 M34 49 H60 M34 58 H57" stroke="#d4d4dd" stroke-width="2"/>
+                    <circle cx="34" cy="69" r="5" fill="#f6b9e6"/>
+                    <path d="M31 69 L33 71 L37 66" stroke="#fff" stroke-width="2" fill="none"/>
+                    <circle cx="80" cy="31" r="9" fill="none" stroke="#e9a4d9" stroke-width="2"/>
+                    <path d="M80 40 V67 M80 49 L70 58 M80 49 L89 58 M80 67 L73 79 M80 67 L88 79" stroke="#e9a4d9" stroke-width="2" fill="none"/>
+                    <circle cx="16" cy="24" r="11" fill="none" stroke="#e83cb7" stroke-width="2"/>
+                    <path d="M24 32 L34 42" stroke="#e83cb7" stroke-width="4"/>
+                  </svg>
+                </div>
+
+                <div>
+                  <h4>Understanding Your Symptoms.</h4>
+                  <p>Review details to understand individual health concerns.</p>
+                  <b>Read More&nbsp; +</b>
+                </div>
+              </div>
+            </div>
+
+            <!-- SERVICE 04 -->
+            <div class="pw-service-box service-green">
+              <div class="pw-service-heading">
+                <strong>04</strong>
+                <span>PERSONAL GUIDANCE</span>
+              </div>
+
+              <div class="pw-service-content">
+                <div class="pw-service-illustration">
+                  <svg viewBox="0 0 100 100" aria-hidden="true">
+                    <circle cx="50" cy="50" r="45" fill="#e9f6f0"/>
+                    <circle cx="31" cy="43" r="11" fill="#b87b5d"/>
+                    <path d="M20 42 Q21 20 35 26 Q45 31 42 45Z" fill="#302521"/>
+                    <path d="M12 84 Q14 59 31 57 Q48 59 51 84Z" fill="#d8eee5"/>
+                    <rect x="51" y="18" width="39" height="59" rx="5" fill="#fff" stroke="#65b49b" stroke-width="2"/>
+                    <rect x="58" y="26" width="25" height="7" rx="2" fill="#d6eee5"/>
+                    <path d="M59 43 H82 M59 50 H80" stroke="#cbded5" stroke-width="2"/>
+                    <circle cx="61" cy="61" r="3" fill="#65b49b"/>
+                    <path d="M59 61 L61 63 L65 58" fill="none" stroke="#fff" stroke-width="1.5"/>
+                    <path d="M59 70 H80" stroke="#cbded5" stroke-width="2"/>
+                  </svg>
+                </div>
+
+                <div>
+                  <h4>Guidance Based on Your Needs.</h4>
+                  <p>Explore suitable care options and recommended next steps.</p>
+                  <b>Read More&nbsp; +</b>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="pw-project-info">
+          <span>MADAWA • PAGE 03</span>
+          <h4>Healthcare Services</h4>
+          <p>Services & Care Information</p>
+        </div>
+      </a>
+
+      <!-- 7. MADAWA - DEMO -->
+      <a class="pw-project" href="https://madawahealthcare.com/demo/" target="_blank" rel="noopener noreferrer">
+        <div class="pw-project-image">
+          <img src="https://madawahealthcare.com/wp-content/uploads/2026/11/Homeopathic-Consultancy.jpg"
+               alt="Madawa Healthcare website visual">
+          <span class="pw-view">VIEW DEMO ↗</span>
+        </div>
+        <div class="pw-project-info">
+          <span>MADAWA • WEBSITE DEMO</span>
+          <h4>Madawa Healthcare Demo</h4>
+          <p>Website Design & Development</p>
+        </div>
+      </a>
+
+
+      <!-- ================= DUPLICATE SET FOR LOOP ================= -->
+
+      <!-- 1. ABRO -->
+      <a class="pw-project" href="https://abroeducation.com/" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1">
+        <div class="pw-project-image">
+          <img src="https://abroeducation.com/wp-content/uploads/2026/09/IELTS-PTE-Study-Abroad-Consultants.webp" alt="">
+          <span class="pw-view">VIEW WEBSITE ↗</span>
+        </div>
+        <div class="pw-project-info">
+          <span>COMPLETE WEBSITE</span>
+          <h4>Abro Education</h4>
+          <p>Education & Study Abroad</p>
+        </div>
+      </a>
+
+      <!-- 2. MADAWA SHORT HEIGHT -->
+      <a class="pw-project" href="https://madawahealthcare.com/short-height-problem-2/" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1">
+        <div class="pw-project-image pw-short-image">
+          <img src="https://madawahealthcare.com/wp-content/uploads/2026/11/short-height-problem.jpg" alt="">
+          <span class="pw-view">VIEW PAGE ↗</span>
+        </div>
+        <div class="pw-project-info">
+          <span>MADAWA • PAGE 01</span>
+          <h4>Short Height Problem</h4>
+          <p>Healthcare Information Page</p>
+        </div>
+      </a>
+
+      <!-- 3. ASTEC PAGE 1 -->
+      <a class="pw-project" href="https://astec.pk/screw-air-compressor-parts-and-repairing-services-2/" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1">
+        <div class="pw-project-image">
+          <img src="https://astec.pk/wp-content/uploads/2026/07/screw-air-compressor-parts-and-repairing-services.jpg" alt="">
+          <span class="pw-view">VIEW PAGE ↗</span>
+        </div>
+        <div class="pw-project-info">
+          <span>ASTEC • PAGE 01</span>
+          <h4>Compressor Parts & Repair</h4>
+          <p>Industrial Service Page</p>
+        </div>
+      </a>
+
+      <!-- 4. MADAWA WOMEN'S HEALTH -->
+      <a class="pw-project" href="https://madawahealthcare.com/womens-health-issues/" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1">
+        <div class="pw-project-image">
+          <img src="https://madawahealthcare.com/wp-content/uploads/2026/11/Homeopathic-Consultancy.jpg" alt="">
+          <span class="pw-view">VIEW PAGE ↗</span>
+        </div>
+        <div class="pw-project-info">
+          <span>MADAWA • PAGE 02</span>
+          <h4>Women's Health Issues</h4>
+          <p>Healthcare Information Page</p>
+        </div>
+      </a>
+
+      <!-- 5. ASTEC PAGE 2 -->
+      <a class="pw-project" href="https://astec.pk/screw-air-compressors-spare-parts-expert-repair-services/" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1">
+        <div class="pw-project-image">
+          <img src="https://astec.pk/wp-content/uploads/2026/11/screw-air-compressors-spare-parts-expert-repair-services-1.jpg" alt="">
+          <span class="pw-view">VIEW PAGE ↗</span>
+        </div>
+        <div class="pw-project-info">
+          <span>ASTEC • PAGE 02</span>
+          <h4>Spare Parts & Expert Repair</h4>
+          <p>Industrial Service Page</p>
+        </div>
+      </a>
+
+      <!-- 6. MADAWA SERVICES - SAME CODED REFERENCE DESIGN -->
+      <a class="pw-project" href="https://madawahealthcare.com/services/" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1">
+        <div class="pw-project-image pw-services-image">
+          <div class="pw-services-preview">
+
+            <div class="pw-service-box service-red">
+              <div class="pw-service-heading">
+                <strong>01</strong><span>FIRST CONTACT</span>
+              </div>
+              <div class="pw-service-content">
+                <div class="pw-service-illustration">
+                  <svg viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="45" fill="#fff0ed"/>
+                    <circle cx="34" cy="39" r="12" fill="#ad765b"/>
+                    <path d="M21 38 Q22 15 39 22 Q48 29 44 41Z" fill="#302522"/>
+                    <path d="M18 83 Q19 56 34 54 Q50 56 52 83Z" fill="#f16d56"/>
+                    <circle cx="69" cy="39" r="12" fill="#b87c5c"/>
+                    <path d="M57 37 Q59 17 74 24 Q84 29 80 41Z" fill="#302522"/>
+                    <path d="M55 83 Q56 57 70 54 Q84 57 88 83Z" fill="#fff"/>
+                    <path d="M17 15 Q17 7 25 7 H48 Q56 7 56 15 V26 H32 L23 33 V26 Q17 26 17 15Z" fill="#fff" stroke="#e96e5b" stroke-width="2"/>
+                  </svg>
+                </div>
+                <div><h4>Tell Us What You're Experiencing.</h4><p>Share your concerns and symptoms with our healthcare team.</p><b>Read More&nbsp; +</b></div>
+              </div>
+            </div>
+
+            <div class="pw-service-box service-blue">
+              <div class="pw-service-heading">
+                <strong>02</strong><span>ACTIVE LISTENING</span>
+              </div>
+              <div class="pw-service-content">
+                <div class="pw-service-illustration">
+                  <svg viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="45" fill="#e8f7fc"/>
+                    <circle cx="47" cy="37" r="13" fill="#b87b5d"/>
+                    <path d="M34 37 Q35 15 51 20 Q62 25 59 39Z" fill="#352a25"/>
+                    <path d="M22 83 Q24 55 47 53 Q70 55 73 83Z" fill="#079bda"/>
+                    <path d="M39 56 L47 70 L56 56" fill="none" stroke="#fff" stroke-width="3"/>
+                    <circle cx="78" cy="31" r="10" fill="#ffe3d7" stroke="#dcaa96" stroke-width="2"/>
+                  </svg>
+                </div>
+                <div><h4>We Listen Before We Guide.</h4><p>Understand your concerns and medical history.</p><b>Read More&nbsp; +</b></div>
+              </div>
+            </div>
+
+            <div class="pw-service-box service-pink">
+              <div class="pw-service-heading">
+                <strong>03</strong><span>HEALTH REVIEW</span>
+              </div>
+              <div class="pw-service-content">
+                <div class="pw-service-illustration">
+                  <svg viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="45" fill="#fff0fa"/>
+                    <rect x="24" y="19" width="48" height="65" rx="6" fill="#fff" stroke="#e83cb7" stroke-width="2"/>
+                    <rect x="39" y="15" width="20" height="8" rx="3" fill="#e83cb7"/>
+                    <path d="M34 40 H63 M34 49 H60 M34 58 H57" stroke="#d4d4dd" stroke-width="2"/>
+                    <circle cx="34" cy="69" r="5" fill="#f6b9e6"/>
+                    <path d="M31 69 L33 71 L37 66" stroke="#fff" stroke-width="2" fill="none"/>
+                    <circle cx="16" cy="24" r="11" fill="none" stroke="#e83cb7" stroke-width="2"/>
+                    <path d="M24 32 L34 42" stroke="#e83cb7" stroke-width="4"/>
+                  </svg>
+                </div>
+                <div><h4>Understanding Your Symptoms.</h4><p>Review details to understand individual health concerns.</p><b>Read More&nbsp; +</b></div>
+              </div>
+            </div>
+
+            <div class="pw-service-box service-green">
+              <div class="pw-service-heading">
+                <strong>04</strong><span>PERSONAL GUIDANCE</span>
+              </div>
+              <div class="pw-service-content">
+                <div class="pw-service-illustration">
+                  <svg viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="45" fill="#e9f6f0"/>
+                    <circle cx="31" cy="43" r="11" fill="#b87b5d"/>
+                    <path d="M20 42 Q21 20 35 26 Q45 31 42 45Z" fill="#302521"/>
+                    <path d="M12 84 Q14 59 31 57 Q48 59 51 84Z" fill="#d8eee5"/>
+                    <rect x="51" y="18" width="39" height="59" rx="5" fill="#fff" stroke="#65b49b" stroke-width="2"/>
+                    <rect x="58" y="26" width="25" height="7" rx="2" fill="#d6eee5"/>
+                    <path d="M59 43 H82 M59 50 H80" stroke="#cbded5" stroke-width="2"/>
+                    <circle cx="61" cy="61" r="3" fill="#65b49b"/>
+                  </svg>
+                </div>
+                <div><h4>Guidance Based on Your Needs.</h4><p>Explore suitable care options and recommended next steps.</p><b>Read More&nbsp; +</b></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <div class="pw-project-info">
+          <span>MADAWA • PAGE 03</span>
+          <h4>Healthcare Services</h4>
+          <p>Services & Care Information</p>
+        </div>
+      </a>
+
+      <!-- 7. MADAWA DEMO -->
+      <a class="pw-project" href="https://madawahealthcare.com/demo/" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1">
+        <div class="pw-project-image">
+          <img src="https://madawahealthcare.com/wp-content/uploads/2026/11/Homeopathic-Consultancy.jpg" alt="">
+          <span class="pw-view">VIEW DEMO ↗</span>
+        </div>
+        <div class="pw-project-info">
+          <span>MADAWA • WEBSITE DEMO</span>
+          <h4>Madawa Healthcare Demo</h4>
+          <p>Website Design & Development</p>
+        </div>
+      </a>
+
+    </div>
+  </div>
+
+  <!-- BOTTOM DETAIL -->
+  <div class="pw-bottom">
+    <span>CREATIVE IDEAS</span>
+    <span class="pw-bottom-line"></span>
+    <span>DIGITAL SOLUTIONS</span>
+  </div>
+
+</section>
+
+
+<style>
+
+/* =========================================
+   PREVIOUS WORK - PORTFOLIO SECTION
+========================================= */
+
+.previous-work {
+  --pw-purple: #8054cf;
+  --pw-purple-dark: #563495;
+  --pw-yellow: #e8d94c;
+  --pw-ink: #282333;
+
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  padding: 19.5px 0 13.5px;
+  color: var(--pw-ink);
+
+  background:
+    radial-gradient(ellipse at 15% 15%, rgba(255,255,255,.9), transparent 38%),
+    radial-gradient(ellipse at 85% 80%, rgba(171,137,225,.18), transparent 38%),
+    linear-gradient(135deg, #f5f0fc, #e9e0f7 55%, #f5f0fc);
+
+  font-family: inherit;
+}
+
+.previous-work::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: .2;
+  background-image: radial-gradient(#8c72b4 .6px, transparent .6px);
+  background-size: 6px 6px;
+}
+
+/* HEADING */
+
+.pw-hero {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  min-height: 200px;
+  margin: 0 auto;
+  padding: 15px 30px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pw-title-area {
+  position: relative;
+  width: 100%;
+  text-align: center;
+  padding: 0 0 35px;
+}
+
+.pw-title-area h2 {
+  position: relative;
+  z-index: 2;
+  margin: 0;
+  font-size: clamp(75px, 13vw, 165px);
+  line-height: .95;
+  letter-spacing: -.065em;
+  font-weight: 950;
+  color: #fff;
+  -webkit-text-stroke: 1px rgba(100,75,145,.1);
+  text-shadow: 0 8px 25px rgba(69,42,110,.12);
+}
+
+.pw-yellow-line {
+  position: absolute;
+  z-index: 3;
+  top: 48%;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: var(--pw-yellow);
+}
+
+.pw-subtitle {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: -2px;
+  font-size: clamp(11px, 1.5vw, 17px);
+  color: #645c70;
+  letter-spacing: .5px;
+}
+
+.pw-divider {
+  color: var(--pw-purple);
+  font-weight: 800;
+}
+
+.pw-handwriting {
+  position: absolute;
+  z-index: 5;
+  right: 5%;
+  bottom: 0;
+  color: var(--pw-yellow);
+  font-family: "Brush Script MT", "Segoe Script", cursive;
+  font-size: clamp(23px, 4vw, 49px);
+  font-style: italic;
+  transform: rotate(-5deg);
+  white-space: nowrap;
+}
+
+/* INTRODUCTION */
+
+.pw-intro {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 760px;
+  padding: 0 20px;
+  margin: 25px auto;
+}
+
+.pw-label {
+  display: inline-block;
+  color: var(--pw-purple);
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 3px;
+  margin-bottom: 9px;
+}
+
+.pw-intro h3 {
+  margin: 0;
+  font-size: clamp(27px, 4vw, 42px);
+  font-weight: 850;
+  letter-spacing: -1.3px;
+  color: var(--pw-ink);
+}
+
+.pw-intro h3 span {
+  color: var(--pw-purple);
+}
+
+.pw-intro p {
+  max-width: 620px;
+  margin: 12px auto 0;
+  color: #716a7e;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* SLIDER */
+
+.pw-slider {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  overflow: hidden;
+  padding: 22px 0 30px;
+}
+
+.pw-slider::before,
+.pw-slider::after {
+  content: "";
+  position: absolute;
+  z-index: 4;
+  top: 0;
+  bottom: 0;
+  width: clamp(20px, 5vw, 70px);
+  pointer-events: none;
+}
+
+.pw-slider::before {
+  left: 0;
+  background: linear-gradient(90deg, #f0eafa, transparent);
+}
+
+.pw-slider::after {
+  right: 0;
+  background: linear-gradient(270deg, #f0eafa, transparent);
+}
+
+.pw-track {
+  display: flex;
+  align-items: stretch;
+  gap: 22px;
+  width: max-content;
+  animation: pw-scroll 58s linear infinite;
+  padding: 0 15px;
+}
+
+.pw-slider:hover .pw-track {
+  animation-play-state: paused;
+}
+
+.pw-project {
+  display: block;
+  flex: 0 0 clamp(250px, 26vw, 330px);
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  background: #fff;
+  border-radius: 9px;
+  border: 1px solid rgba(255,255,255,.9);
+  box-shadow: 0 12px 25px rgba(62,43,93,.16);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.pw-project:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 30px rgba(62,43,93,.23);
+}
+
+.pw-project-image {
+  position: relative;
+  width: 100%;
+  height: 205px;
+  overflow: hidden;
+  background: #eee8f7;
+}
+
+.pw-project-image > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+
+.pw-project:hover .pw-project-image > img {
+  transform: scale(1.05);
+}
+
+.pw-project-info {
+  padding: 14px 15px 16px;
+}
+
+.pw-project-info > span {
+  display: block;
+  color: var(--pw-purple);
+  font-size: 8px;
+  font-weight: 850;
+  letter-spacing: 1.5px;
+  margin-bottom: 6px;
+}
+
+.pw-project-info h4 {
+  margin: 0 0 5px;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.3;
+  color: #30283e;
+}
+
+.pw-project-info p {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.5;
+  color: #80798b;
+}
+
+.pw-view {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  background: rgba(70,43,112,.55);
+  opacity: 0;
+  transition: opacity .3s ease;
+}
+
+.pw-project:hover .pw-view {
+  opacity: 1;
+}
+
+/* SHORT HEIGHT IMAGE */
+
+.pw-short-image {
+  background: #eff7f2;
+}
+
+.pw-short-image img {
+  object-fit: contain;
+  padding: 5px;
+}
+
+/* MADAWA SERVICES - REFERENCE IMAGE CODE */
+
+.pw-services-image {
+  height: 225px;
+  padding: 7px;
+  background: #f6f7f5;
+}
+
+.pw-services-preview {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 6px;
+}
+
+.pw-service-box {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #e8e7e4;
+  border-radius: 8px;
+  padding: 8px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(30,30,30,.04);
+}
+
+.pw-service-heading {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.pw-service-heading strong {
+  font-size: 27px;
+  line-height: 1;
+  letter-spacing: -2px;
+  color: var(--service-color);
+}
+
+.pw-service-heading span {
+  font-size: 6px;
+  font-weight: 900;
+  letter-spacing: .8px;
+  color: var(--service-color);
+}
+
+.pw-service-content {
+  display: grid;
+  grid-template-columns: 38% 1fr;
+  gap: 7px;
+  align-items: center;
+  margin-top: 4px;
+}
+
+.pw-service-illustration {
+  width: 100%;
+  aspect-ratio: 1;
+}
+
+.pw-service-illustration svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.pw-service-content h4 {
+  font-size: 8px;
+  line-height: 1.15;
+  margin: 0 0 5px;
+  color: #252633;
+  font-weight: 900;
+}
+
+.pw-service-content p {
+  font-size: 6px;
+  line-height: 1.4;
+  margin: 0 0 4px;
+  color: #85858b;
+}
+
+.pw-service-content b {
+  font-size: 6px;
+  color: var(--service-color);
+  border-bottom: 1px solid var(--service-color);
+  padding-bottom: 2px;
+}
+
+.service-red {
+  --service-color: #e45c4d;
+}
+
+.service-blue {
+  --service-color: #28a9d9;
+}
+
+.service-pink {
+  --service-color: #e342b5;
+}
+
+.service-green {
+  --service-color: #56a98c;
+}
+
+/* ANIMATION */
+
+@keyframes pw-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(calc(-50% - 11px));
+  }
+}
+
+/* BOTTOM */
+
+.pw-bottom {
+  position: relative;
+  z-index: 1;
+  max-width: 1150px;
+  margin: 10px auto 0;
+  padding: 15px 20px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  color: var(--pw-purple-dark);
+  font-size: 9px;
+  font-weight: 850;
+  letter-spacing: 2px;
+}
+
+.pw-bottom-line {
+  height: 2px;
+  width: 75px;
+  background: var(--pw-yellow);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+  .previous-work {
+    padding: 10.5px 0 8.4px;
+  }
+
+  .pw-hero {
+    min-height: 150px;
+    padding: 15px 10px 0;
+  }
+
+  .pw-title-area {
+    padding-bottom: 24px;
+  }
+
+  .pw-title-area h2 {
+    font-size: clamp(53px, 13vw, 90px);
+  }
+
+  .pw-yellow-line {
+    height: 3px;
+    top: 46%;
+  }
+
+  .pw-subtitle {
+    font-size: 9px;
+    gap: 5px;
+  }
+
+  .pw-handwriting {
+    right: 2%;
+    bottom: 0;
+    font-size: clamp(17px, 4vw, 27px);
+  }
+
+  .pw-intro {
+    margin: 20px auto 17px;
+  }
+
+  .pw-intro h3 {
+    font-size: 27px;
+  }
+
+  .pw-intro p {
+    font-size: 11px;
+  }
+
+  .pw-slider {
+    padding: 15px 0 23px;
+  }
+
+  .pw-track {
+    gap: 13px;
+    animation-duration: 48s;
+  }
+
+  .pw-project {
+    flex-basis: 240px;
+  }
+
+  .pw-project-image {
+    height: 175px;
+  }
+
+  .pw-services-image {
+    height: 190px;
+  }
+
+  .pw-service-box {
+    padding: 6px;
+  }
+
+  .pw-service-heading strong {
+    font-size: 22px;
+  }
+
+  .pw-service-content h4 {
+    font-size: 7px;
+  }
+
+  .pw-service-content p,
+  .pw-service-content b {
+    font-size: 5px;
+  }
+
+  .pw-bottom {
+    font-size: 7px;
+    letter-spacing: 1.3px;
+    gap: 9px;
+  }
+
+  .pw-bottom-line {
+    width: 35px;
+  }
+}
+
+@media (max-width: 380px) {
+  .pw-title-area h2 {
+    font-size: 51px;
+  }
+
+  .pw-handwriting {
+    font-size: 16px;
+  }
+
+  .pw-project {
+    flex-basis: 220px;
+  }
+
+  .pw-project-image {
+    height: 160px;
+  }
+
+  .pw-services-image {
+    height: 180px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .pw-track {
+    animation: none;
+  }
+
+  .pw-project,
+  .pw-project-image img {
+    transition: none;
+  }
+}
+
+</style>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<section class="creative-reviews" id="client-reviews">
+
+  <div class="cr-blob cr-blob-one"></div>
+  <div class="cr-blob cr-blob-two"></div>
+  <div class="cr-blob cr-blob-three"></div>
+
+  <!-- HEADER -->
+  <div class="cr-header">
+    <div class="cr-eyebrow">
+      <span></span>
+      CLIENT CONVERSATIONS
+      <span></span>
+    </div>
+
+    <h2>
+      Good Work.<br>
+      <span>Happy Connections.</span>
+    </h2>
+
+    <p>
+      Great digital experiences begin with understanding,
+      creativity and meaningful collaboration.
+    </p>
+  </div>
+
+  <!-- WHATSAPP STYLE CHAT BENTO GRID -->
+  <div class="cr-bento">
+
+    <!-- CHAT 01 -->
+    <article class="cr-chat-card cr-chat-coral">
+
+      <div class="cr-demo-label">DEMO CHAT</div>
+
+      <div class="cr-chat-window">
+
+        <div class="cr-chat-header">
+          <div class="cr-chat-back">‹</div>
+          <div class="cr-chat-avatar chat-avatar-coral">AM</div>
+
+          <div class="cr-chat-person">
+            <strong>Ayesha Malik</strong>
+            <span>Illustrative conversation</span>
+          </div>
+
+          <div class="cr-chat-more">⋮</div>
+        </div>
+
+        <div class="cr-chat-body">
+          <div class="cr-chat-date">TODAY</div>
+
+          <div class="cr-message cr-received">
+            The website looks so beautiful! I really like the clean
+            design and the way everything is organised.
+            <small>10:24 AM</small>
+          </div>
+
+          <div class="cr-message cr-sent">
+            Thank you! It was a pleasure working on your project.
+            <small>10:26 AM <b>✓✓</b></small>
+          </div>
+
+          <div class="cr-message cr-received">
+            The overall presentation is exactly what I wanted. Great work!
+            <small>10:28 AM</small>
+          </div>
+        </div>
+
+        <div class="cr-chat-footer">
+          <span class="cr-chat-smile">☺</span>
+          <span>Message</span>
+          <span class="cr-chat-paper">➤</span>
+        </div>
+
+      </div>
+
+      <div class="cr-card-caption">
+        <span>WEBSITE DESIGN</span>
+        <h3>A Beautiful First Impression.</h3>
+      </div>
+
+    </article>
+
+
+    <!-- CHAT 02 -->
+    <article class="cr-chat-card cr-chat-blue">
+
+      <div class="cr-demo-label">DEMO CHAT</div>
+
+      <div class="cr-chat-window">
+
+        <div class="cr-chat-header">
+          <div class="cr-chat-back">‹</div>
+          <div class="cr-chat-avatar chat-avatar-blue">HR</div>
+
+          <div class="cr-chat-person">
+            <strong>Hamza Rauf</strong>
+            <span>Illustrative conversation</span>
+          </div>
+
+          <div class="cr-chat-more">⋮</div>
+        </div>
+
+        <div class="cr-chat-body">
+          <div class="cr-chat-date">TODAY</div>
+
+          <div class="cr-message cr-received">
+            I really appreciate the attention to detail. The layout
+            looks professional and very easy to navigate.
+            <small>11:15 AM</small>
+          </div>
+
+          <div class="cr-message cr-sent">
+            Glad you liked it! I wanted to keep the experience simple
+            and user-friendly.
+            <small>11:18 AM <b>✓✓</b></small>
+          </div>
+
+          <div class="cr-message cr-received">
+            That is exactly what makes the website stand out!
+            <small>11:20 AM</small>
+          </div>
+        </div>
+
+        <div class="cr-chat-footer">
+          <span class="cr-chat-smile">☺</span>
+          <span>Message</span>
+          <span class="cr-chat-paper">➤</span>
+        </div>
+
+      </div>
+
+      <div class="cr-card-caption">
+        <span>USER EXPERIENCE</span>
+        <h3>Simple. Smart. Professional.</h3>
+      </div>
+
+    </article>
+
+
+    <!-- CHAT 03 -->
+    <article class="cr-chat-card cr-chat-yellow">
+
+      <div class="cr-demo-label">DEMO CHAT</div>
+
+      <div class="cr-chat-window">
+
+        <div class="cr-chat-header">
+          <div class="cr-chat-back">‹</div>
+          <div class="cr-chat-avatar chat-avatar-yellow">SA</div>
+
+          <div class="cr-chat-person">
+            <strong>Sana Ahmed</strong>
+            <span>Illustrative conversation</span>
+          </div>
+
+          <div class="cr-chat-more">⋮</div>
+        </div>
+
+        <div class="cr-chat-body">
+          <div class="cr-chat-date">TODAY</div>
+
+          <div class="cr-message cr-received">
+            The colours, typography and overall website design
+            look amazing together.
+            <small>12:02 PM</small>
+          </div>
+
+          <div class="cr-message cr-sent">
+            Thank you for trusting me with your project!
+            <small>12:05 PM <b>✓✓</b></small>
+          </div>
+
+          <div class="cr-message cr-received">
+            Looking forward to working together again.
+            <small>12:07 PM</small>
+          </div>
+        </div>
+
+        <div class="cr-chat-footer">
+          <span class="cr-chat-smile">☺</span>
+          <span>Message</span>
+          <span class="cr-chat-paper">➤</span>
+        </div>
+
+      </div>
+
+      <div class="cr-card-caption">
+        <span>CREATIVE DESIGN</span>
+        <h3>Creativity in Every Detail.</h3>
+      </div>
+
+    </article>
+
+
+    <!-- CHAT 04 -->
+    <article class="cr-chat-card cr-chat-purple">
+
+      <div class="cr-demo-label">DEMO CHAT</div>
+
+      <div class="cr-chat-window">
+
+        <div class="cr-chat-header">
+          <div class="cr-chat-back">‹</div>
+          <div class="cr-chat-avatar chat-avatar-purple">FK</div>
+
+          <div class="cr-chat-person">
+            <strong>Farhan Khalid</strong>
+            <span>Illustrative conversation</span>
+          </div>
+
+          <div class="cr-chat-more">⋮</div>
+        </div>
+
+        <div class="cr-chat-body">
+          <div class="cr-chat-date">TODAY</div>
+
+          <div class="cr-message cr-received">
+            Everything looks organised and the design gives the
+            brand a much better online presence.
+            <small>01:10 PM</small>
+          </div>
+
+          <div class="cr-message cr-sent">
+            Happy to hear that! I enjoyed creating this experience.
+            <small>01:13 PM <b>✓✓</b></small>
+          </div>
+
+          <div class="cr-message cr-received">
+            The final presentation looks excellent!
+            <small>01:15 PM</small>
+          </div>
+        </div>
+
+        <div class="cr-chat-footer">
+          <span class="cr-chat-smile">☺</span>
+          <span>Message</span>
+          <span class="cr-chat-paper">➤</span>
+        </div>
+
+      </div>
+
+      <div class="cr-card-caption">
+        <span>BUSINESS WEBSITE</span>
+        <h3>Made to Make an Impact.</h3>
+      </div>
+
+    </article>
+
+  </div>
+
+  <!-- BOTTOM MESSAGE -->
+  <div class="cr-bottom">
+    <div class="cr-bottom-star">✳</div>
+
+    <div class="cr-bottom-content">
+      <span>CREATIVITY MEETS COLLABORATION</span>
+      <h3>Every Project Has a Story.</h3>
+    </div>
+
+    <div class="cr-bottom-accent"></div>
+  </div>
+
+</section>
+
+
+<style>
+
+/* ===================================
+   CREATIVE REVIEWS - WHATSAPP BENTO
+=================================== */
+
+.creative-reviews {
+  --cr-purple: #8054cf;
+  --cr-dark: #563495;
+
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  isolation: isolate;
+
+  padding: 65px clamp(16px, 5vw, 65px);
+
+  color: #292435;
+  font-family: 'Poppins', sans-serif;
+
+  background:
+    radial-gradient(circle at 8% 12%, rgba(255,255,255,.95), transparent 32%),
+    radial-gradient(circle at 90% 85%, rgba(207,181,245,.32), transparent 35%),
+    linear-gradient(135deg, #f8f4fd, #eae1f8 52%, #f6f1fc);
+}
+
+.creative-reviews *,
+.creative-reviews *::before,
+.creative-reviews *::after {
+  box-sizing: border-box;
+}
+
+/* BACKGROUND DECORATIONS */
+
+.cr-blob {
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(2px);
+  animation: cr-float 8s ease-in-out infinite;
+}
+
+.cr-blob-one {
+  width: 220px;
+  height: 220px;
+  top: 90px;
+  left: -100px;
+  background: rgba(255,151,125,.12);
+}
+
+.cr-blob-two {
+  width: 270px;
+  height: 270px;
+  right: -130px;
+  top: 38%;
+  background: rgba(79,190,224,.13);
+  animation-delay: -3s;
+}
+
+.cr-blob-three {
+  width: 180px;
+  height: 180px;
+  bottom: 0;
+  left: 35%;
+  background: rgba(225,117,197,.12);
+  animation-delay: -5s;
+}
+
+@keyframes cr-float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-18px) rotate(12deg); }
+}
+
+/* HEADER */
+
+.cr-header {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 45px;
+  animation: cr-enter .8s ease both;
+}
+
+.cr-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  color: var(--cr-purple);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2.8px;
+  margin-bottom: 16px;
+}
+
+.cr-eyebrow span {
+  height: 2px;
+  width: 32px;
+  border-radius: 4px;
+  background: #e5c94b;
+}
+
+.cr-header h2 {
+  font-size: clamp(36px, 5.3vw, 63px);
+  line-height: 1.14;
+  font-weight: 900;
+  letter-spacing: -2.2px;
+  margin: 0;
+  color: #292435;
+}
+
+.cr-header h2 span {
+  background: linear-gradient(90deg, #8054cf, #d35ba5, #ed9d46);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.cr-header > p {
+  max-width: 600px;
+  margin: 16px auto 0;
+  color: #797385;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* BENTO GRID */
+
+.cr-bento {
+  position: relative;
+  z-index: 1;
+
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 19px;
+}
+
+/* CHAT CARDS */
+
+.cr-chat-card {
+  position: relative;
+  min-width: 0;
+  padding: 14px;
+
+  border: 1px solid rgba(255,255,255,.95);
+  border-radius: 19px;
+
+  box-shadow: 0 12px 30px rgba(69,46,102,.09);
+
+  transition:
+    transform .4s cubic-bezier(.2,.8,.2,1),
+    box-shadow .4s ease;
+
+  animation: cr-enter .8s ease both;
+}
+
+.cr-chat-card:nth-child(1) { grid-column: span 7; animation-delay: .1s; }
+.cr-chat-card:nth-child(2) { grid-column: span 5; animation-delay: .2s; }
+.cr-chat-card:nth-child(3) { grid-column: span 4; animation-delay: .3s; }
+.cr-chat-card:nth-child(4) { grid-column: span 8; animation-delay: .4s; }
+
+.cr-chat-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 22px 42px rgba(69,46,102,.17);
+}
+
+.cr-chat-coral {
+  background: linear-gradient(145deg, #fff0e9, #ffdacc);
+}
+
+.cr-chat-blue {
+  background: linear-gradient(145deg, #e8f4ff, #d5e9ff);
+}
+
+.cr-chat-yellow {
+  background: linear-gradient(145deg, #fff9e1, #ffedb8);
+}
+
+.cr-chat-purple {
+  background: linear-gradient(145deg, #f1e8ff, #dfcff9);
+}
+
+/* DEMO LABEL */
+
+.cr-demo-label {
+  display: inline-flex;
+  padding: 5px 9px;
+  margin: 0 0 10px 2px;
+
+  border-radius: 20px;
+  background: rgba(255,255,255,.72);
+  border: 1px solid rgba(80,60,100,.09);
+
+  color: #78658c;
+  font-size: 7px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+/* CHAT WINDOW */
+
+.cr-chat-window {
+  overflow: hidden;
+  background: #e8e4dc;
+  border: 1px solid rgba(255,255,255,.8);
+  border-radius: 13px;
+
+  box-shadow:
+    0 7px 18px rgba(40,35,48,.10),
+    inset 0 1px 0 rgba(255,255,255,.9);
+}
+
+/* CHAT HEADER */
+
+.cr-chat-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  min-height: 58px;
+  padding: 9px 12px;
+
+  background: #f7f8f8;
+  border-bottom: 1px solid #e5e8e5;
+}
+
+.cr-chat-back {
+  font-size: 26px;
+  color: #596b62;
+  line-height: 1;
+}
+
+.cr-chat-avatar {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+
+  color: #fff;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.chat-avatar-coral {
+  background: linear-gradient(135deg, #ef987f, #d3656f);
+}
+
+.chat-avatar-blue {
+  background: linear-gradient(135deg, #59a8ea, #5476bd);
+}
+
+.chat-avatar-yellow {
+  background: linear-gradient(135deg, #efbd47, #d98c36);
+}
+
+.chat-avatar-purple {
+  background: linear-gradient(135deg, #a779df, #6947af);
+}
+
+.cr-chat-person {
+  flex: 1;
+  min-width: 0;
+}
+
+.cr-chat-person strong {
+  display: block;
+  color: #27382f;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.cr-chat-person span {
+  display: block;
+  color: #87918c;
+  font-size: 8px;
+  margin-top: 2px;
+}
+
+.cr-chat-more {
+  color: #64786d;
+  font-size: 22px;
+}
+
+/* CHAT BODY */
+
+.cr-chat-body {
+  min-height: 230px;
+  padding: 14px 13px 13px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+
+  background-color: #eeeae1;
+
+  background-image:
+    radial-gradient(rgba(112,130,113,.12) .7px, transparent .7px);
+
+  background-size: 12px 12px;
+}
+
+.cr-chat-date {
+  align-self: center;
+  padding: 4px 10px;
+  border-radius: 6px;
+
+  color: #758077;
+  background: rgba(255,255,255,.78);
+
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* CHAT MESSAGES */
+
+.cr-message {
+  position: relative;
+  max-width: 84%;
+
+  padding: 10px 11px 17px;
+  border-radius: 9px;
+
+  font-size: 9px;
+  line-height: 1.7;
+  color: #3b4640;
+
+  box-shadow: 0 1px 2px rgba(0,0,0,.06);
+}
+
+.cr-received {
+  align-self: flex-start;
+  background: #fff;
+  border-top-left-radius: 2px;
+}
+
+.cr-sent {
+  align-self: flex-end;
+  background: #d8f5d0;
+  border-top-right-radius: 2px;
+}
+
+.cr-message small {
+  position: absolute;
+  right: 8px;
+  bottom: 4px;
+  color: #9a9d98;
+  font-size: 7px;
+}
+
+.cr-message small b {
+  color: #38a7ad;
+  margin-left: 2px;
+  letter-spacing: -2px;
+}
+
+/* CHAT FOOTER */
+
+.cr-chat-footer {
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 6px 11px;
+  background: #f7f8f8;
+
+  color: #a1a7a2;
+  font-size: 9px;
+}
+
+.cr-chat-smile {
+  font-size: 16px;
+}
+
+.cr-chat-footer > span:nth-child(2) {
+  flex: 1;
+  background: #fff;
+  padding: 7px 11px;
+  border-radius: 20px;
+}
+
+.cr-chat-paper {
+  display: grid;
+  place-items: center;
+
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+
+  color: #fff;
+  background: #218d71;
+
+  font-size: 11px;
+}
+
+/* CAPTIONS */
+
+.cr-card-caption {
+  padding: 15px 5px 4px;
+}
+
+.cr-card-caption > span {
+  color: #75658b;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.cr-card-caption h3 {
+  margin: 4px 0 0;
+  color: #302a3b;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+/* BOTTOM BANNER */
+
+.cr-bottom {
+  position: relative;
+  z-index: 1;
+
+  max-width: 1200px;
+  margin: 35px auto 0;
+  padding: 20px 25px;
+
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  border: 1px solid rgba(255,255,255,.95);
+  border-radius: 16px;
+  background: rgba(255,255,255,.65);
+
+  box-shadow: 0 8px 24px rgba(69,46,102,.07);
+}
+
+.cr-bottom-star {
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 13px;
+  color: #fff;
+  background: linear-gradient(135deg, #976ed9, #d06ba6);
+
+  font-size: 24px;
+  animation: cr-float 5s ease-in-out infinite;
+}
+
+.cr-bottom-content {
+  flex: 1;
+}
+
+.cr-bottom-content span {
+  color: #847990;
+  font-size: 8px;
+  letter-spacing: 1.6px;
+  font-weight: 800;
+}
+
+.cr-bottom-content h3 {
+  margin: 3px 0 0;
+  color: #4d367e;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.cr-bottom-accent {
+  width: 75px;
+  height: 4px;
+  border-radius: 10px;
+
+  background: linear-gradient(
+    90deg,
+    #edaa4e,
+    #df72ae,
+    #7d68ce
+  );
+}
+
+/* ENTRANCE ANIMATION */
+
+@keyframes cr-enter {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+  .cr-bento {
+    grid-template-columns: repeat(6, minmax(0,1fr));
+    gap: 15px;
+  }
+
+  .cr-chat-card:nth-child(1),
+  .cr-chat-card:nth-child(2) {
+    grid-column: span 3;
+  }
+
+  .cr-chat-card:nth-child(3),
+  .cr-chat-card:nth-child(4) {
+    grid-column: span 3;
+  }
+
+  .cr-chat-body {
+    min-height: 225px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  .creative-reviews {
+    padding: 42px 13px;
+  }
+
+  .cr-header {
+    margin-bottom: 27px;
+  }
+
+  .cr-header h2 {
+    font-size: 34px;
+    letter-spacing: -1.5px;
+  }
+
+  .cr-header > p {
+    font-size: 11px;
+    line-height: 1.7;
+  }
+
+  .cr-eyebrow {
+    font-size: 8px;
+    letter-spacing: 2px;
+    gap: 7px;
+  }
+
+  .cr-bento {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+  }
+
+  .cr-chat-card:nth-child(1),
+  .cr-chat-card:nth-child(2),
+  .cr-chat-card:nth-child(3),
+  .cr-chat-card:nth-child(4) {
+    grid-column: span 2;
+  }
+
+  .cr-chat-card {
+    padding: 11px;
+    border-radius: 14px;
+  }
+
+  .cr-chat-body {
+    min-height: 205px;
+    padding: 11px;
+    gap: 9px;
+  }
+
+  .cr-message {
+    font-size: 9px;
+    max-width: 88%;
+  }
+
+  .cr-card-caption {
+    padding: 11px 4px 3px;
+  }
+
+  .cr-card-caption h3 {
+    font-size: 14px;
+  }
+
+  .cr-bottom {
+    margin-top: 23px;
+    padding: 13px;
+    gap: 10px;
+  }
+
+  .cr-bottom-star {
+    width: 36px;
+    height: 36px;
+    flex-basis: 36px;
+    font-size: 19px;
+  }
+
+  .cr-bottom-content h3 {
+    font-size: 14px;
+  }
+
+  .cr-bottom-content span {
+    font-size: 7px;
+  }
+
+  .cr-bottom-accent {
+    width: 26px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .cr-card,
+  .cr-blob,
+  .cr-chat-card,
+  .cr-bottom-star {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+</style>
+
+<section class="simple-cta" id="contact">
+  <div class="cta-box">
+
+    <div class="cta-content">
+      <span class="cta-label">LET'S WORK TOGETHER</span>
+
+      <h2>Have a Project in Mind?</h2>
+
+      <p>
+        Let's connect and discuss how I can help bring your ideas
+        to life with creative digital solutions.
+      </p>
+    </div>
+
+    <div class="cta-contact-buttons">
+
+      <a href="tel:+923290305024" class="contact-btn">
+        <span class="contact-icon">☎</span>
+        <span>
+          <small>Call Me</small>
+          <strong>+92 329 0305024</strong>
+        </span>
+      </a>
+
+      <a href="mailto:fnnisa056@gmail.com" class="contact-btn">
+        <span class="contact-icon">✉</span>
+        <span>
+          <small>Email Me</small>
+          <strong>fnnisa056@gmail.com</strong>
+        </span>
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+.simple-cta {
+  width: 100%;
+  padding: 55px 0;
+  background: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  box-sizing: border-box;
+}
+
+.cta-box {
+  width: 100%;
+  padding: 65px 7%;
+  background: #eee5fa;
+  border-radius: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  box-sizing: border-box;
+}
+
+.cta-content {
+  flex: 1;
+  max-width: 650px;
+}
+
+.cta-label {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 17px;
+  color: #8050b5;
+}
+
+.cta-content h2 {
+  font-size: 42px;
+  line-height: 1.3;
+  font-weight: 700;
+  margin: 0 0 16px;
+  color: #432064;
+}
+
+.cta-content p {
+  max-width: 570px;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #665478;
+}
+
+.cta-contact-buttons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.contact-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 17px;
+  background: #ffffff;
+  border: 1px solid #e0d0f1;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.contact-btn:hover {
+  border-color: #8050b5;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(100, 38, 168, 0.10);
+}
+
+.contact-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eee5fa;
+  color: #8050b5;
+  border-radius: 9px;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.contact-btn small {
+  display: block;
+  color: #88769a;
+  font-size: 10px;
+  margin-bottom: 4px;
+}
+
+.contact-btn strong {
+  display: block;
+  color: #432064;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .cta-box {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 45px 30px;
+    gap: 28px;
+  }
+
+  .cta-contact-buttons {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 600px) {
+  .simple-cta {
+    padding: 35px 0;
+  }
+
+  .cta-box {
+    padding: 40px 20px;
+  }
+
+  .cta-content h2 {
+    font-size: 30px;
+  }
+
+  .cta-content p {
+    font-size: 13px;
+  }
+
+  .cta-contact-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .contact-btn {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+</style>
+
+<footer class="portfolio-footer" id="footer">
+  <div class="footer-container">
+
+    <div class="footer-main">
+
+      <!-- Brand -->
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">
+          Fakhar un Nisa<span>.</span>
+        </a>
+
+        <p>
+          Creative Website Developer passionate about building
+          beautiful, functional and user-friendly digital experiences.
+        </p>
+
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/fakhar-un-nisa1/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+          <a href="https://www.facebook.com/peakandpro1" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
+          <a href="https://www.instagram.com/peakandpro" target="_blank" rel="noopener noreferrer" aria-label="Instagram">◎</a>
+        </div>
+      </div>
+
+      <!-- All Section Links -->
+      <div class="footer-links">
+        <h3>Explore Sections</h3>
+        <a href="#home">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#education">Education</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>More Links</h3>
+        <a href="#selected-works">Portfolio</a>
+        <a href="#client-reviews">Client Reviews</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-contact">
+        <h3>Get In Touch</h3>
+
+        <a href="tel:+923290305024" class="footer-contact-item">
+          <span>☎</span>
+          +92 329 0305024
+        </a>
+
+        <a href="mailto:fnnisa056@gmail.com" class="footer-contact-item">
+          <span>✉</span>
+          fnnisa056@gmail.com
+        </a>
+
+        <p>Have an idea? Let's create something amazing together.</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 <strong>Fakhar un Nisa.</strong> All Rights Reserved.</p>
+
+      <a href="#home" class="back-to-top">
+        Back to Top ↑
+      </a>
+    </div>
+
+  </div>
+</footer>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+.portfolio-footer {
+  width: 100%;
+  background: #17131d;
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  padding: 75px 0 0;
+  box-sizing: border-box;
+}
+
+.footer-container {
+  width: 100%;
+  max-width: 1500px;
+  padding: 0 6%;
+  margin: auto;
+  box-sizing: border-box;
+}
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.5fr 0.8fr 0.9fr 1.2fr;
+  gap: 45px;
+  padding-bottom: 55px;
+}
+
+.footer-logo {
+  display: inline-block;
+  font-size: 27px;
+  font-weight: 800;
+  color: #ffffff;
+  text-decoration: none;
+  margin-bottom: 20px;
+  letter-spacing: -0.7px;
+}
+
+.footer-logo span {
+  color: #a77ad6;
+}
+
+.footer-brand p {
+  max-width: 310px;
+  color: #b9b0c2;
+  font-size: 13px;
+  line-height: 1.9;
+  margin: 0 0 23px;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 11px;
+}
+
+.footer-socials a {
+  width: 37px;
+  height: 37px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #292231;
+  color: #ffffff;
+  border: 1px solid #3c3048;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.footer-socials a:hover {
+  background: #8050b5;
+  border-color: #8050b5;
+  transform: translateY(-4px);
+}
+
+.footer-links h3,
+.footer-contact h3 {
+  font-size: 15px;
+  color: #ffffff;
+  font-weight: 600;
+  margin: 7px 0 23px;
+}
+
+.footer-links h3::after,
+.footer-contact h3::after {
+  content: "";
+  display: block;
+  width: 30px;
+  height: 3px;
+  background: #9462c5;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.footer-links a {
+  display: block;
+  width: fit-content;
+  color: #b9b0c2;
+  text-decoration: none;
+  font-size: 12px;
+  margin-bottom: 13px;
+  transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #c49bea;
+  transform: translateX(4px);
+}
+
+.footer-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: #c7bdcf;
+  font-size: 12px;
+  text-decoration: none;
+  margin-bottom: 17px;
+  overflow-wrap: anywhere;
+}
+
+.footer-contact-item span {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #30243c;
+  color: #c49bea;
+  border-radius: 7px;
+  font-size: 16px;
+}
+
+.footer-contact-item:hover {
+  color: #c49bea;
+}
+
+.footer-contact p {
+  color: #9f94aa;
+  font-size: 12px;
+  line-height: 1.8;
+  margin-top: 20px;
+}
+
+.footer-bottom {
+  min-height: 75px;
+  border-top: 1px solid #342b3d;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-bottom p {
+  color: #a99fb1;
+  font-size: 12px;
+  margin: 0;
+}
+
+.footer-bottom strong {
+  color: #d0b1f2;
+}
+
+.back-to-top {
+  color: #c49bea;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.back-to-top:hover {
+  color: #ffffff;
+}
+
+/* Tablet */
+@media (max-width: 950px) {
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+  .portfolio-footer {
+    padding-top: 55px;
+  }
+
+  .footer-container {
+    padding: 0 22px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px 20px;
+    padding-bottom: 35px;
+  }
+
+  .footer-brand,
+  .footer-contact {
+    grid-column: 1 / -1;
+  }
+
+  .footer-logo {
+    font-size: 25px;
+  }
+
+  .footer-brand p {
+    max-width: 100%;
+  }
+
+  .footer-bottom {
+    padding: 20px 0;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 12px;
+  }
+}
+</style>
